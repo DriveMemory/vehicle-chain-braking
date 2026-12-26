@@ -1,0 +1,2230 @@
+table,row,column,printed,expected,source,passed
+base,1,2,2181,2181,"runs N,C,D,S,T and intersections",1
+base,1,3,2018,2018,"runs N,C,D,S,T and intersections",1
+base,1,4,1718,1718,"runs N,C,D,S,T and intersections",1
+base,1,5,2019,2019,"runs N,C,D,S,T and intersections",1
+base,1,6,2010,2010,"runs N,C,D,S,T and intersections",1
+base,1,7,300,300,"runs N,C,D,S,T and intersections",1
+base,1,8,13.8,13.75515818431911966987620357634112792297,"runs N,C,D,S,T and intersections",1
+base,1,9,14.9,14.86620416253716551040634291377601585728,"runs N,C,D,S,T and intersections",1
+base,1,10,291,291,"runs N,C,D,S,T and intersections",1
+base,1,11,9,9,"runs N,C,D,S,T and intersections",1
+base,1,12,1,1,"runs N,C,D,S,T and intersections",1
+base,2,2,2903,2903,"runs N,C,D,S,T and intersections",1
+base,2,3,2837,2837,"runs N,C,D,S,T and intersections",1
+base,2,4,2103,2103,"runs N,C,D,S,T and intersections",1
+base,2,5,2831,2831,"runs N,C,D,S,T and intersections",1
+base,2,6,2818,2818,"runs N,C,D,S,T and intersections",1
+base,2,7,734,734,"runs N,C,D,S,T and intersections",1
+base,2,8,25.3,25.28418877023768515328970031002411298657,"runs N,C,D,S,T and intersections",1
+base,2,9,25.9,25.87240042298202326401127952062037363412,"runs N,C,D,S,T and intersections",1
+base,2,10,715,715,"runs N,C,D,S,T and intersections",1
+base,2,11,19,19,"runs N,C,D,S,T and intersections",1
+base,2,12,0,0,"runs N,C,D,S,T and intersections",1
+base,3,2,296,296,"runs N,C,D,S,T and intersections",1
+base,3,3,281,281,"runs N,C,D,S,T and intersections",1
+base,3,4,199,199,"runs N,C,D,S,T and intersections",1
+base,3,5,279,279,"runs N,C,D,S,T and intersections",1
+base,3,6,278,278,"runs N,C,D,S,T and intersections",1
+base,3,7,82,82,"runs N,C,D,S,T and intersections",1
+base,3,8,27.7,27.70270270270270270270270270270270270270,"runs N,C,D,S,T and intersections",1
+base,3,9,29.2,29.18149466192170818505338078291814946619,"runs N,C,D,S,T and intersections",1
+base,3,10,79,79,"runs N,C,D,S,T and intersections",1
+base,3,11,3,3,"runs N,C,D,S,T and intersections",1
+base,3,12,0,0,"runs N,C,D,S,T and intersections",1
+base,4,2,44,44,"runs N,C,D,S,T and intersections",1
+base,4,3,43,43,"runs N,C,D,S,T and intersections",1
+base,4,4,8,8,"runs N,C,D,S,T and intersections",1
+base,4,5,43,43,"runs N,C,D,S,T and intersections",1
+base,4,6,43,43,"runs N,C,D,S,T and intersections",1
+base,4,7,35,35,"runs N,C,D,S,T and intersections",1
+base,4,8,79.5,79.54545454545454545454545454545454545455,"runs N,C,D,S,T and intersections",1
+base,4,9,81.4,81.39534883720930232558139534883720930233,"runs N,C,D,S,T and intersections",1
+base,4,10,35,35,"runs N,C,D,S,T and intersections",1
+base,4,11,0,0,"runs N,C,D,S,T and intersections",1
+base,4,12,0,0,"runs N,C,D,S,T and intersections",1
+base,5,2,1703,1703,"runs N,C,D,S,T and intersections",1
+base,5,3,1553,1553,"runs N,C,D,S,T and intersections",1
+base,5,4,1236,1236,"runs N,C,D,S,T and intersections",1
+base,5,5,1550,1550,"runs N,C,D,S,T and intersections",1
+base,5,6,1540,1540,"runs N,C,D,S,T and intersections",1
+base,5,7,317,317,"runs N,C,D,S,T and intersections",1
+base,5,8,18.6,18.61421021726365237815619495008807985907,"runs N,C,D,S,T and intersections",1
+base,5,9,20.4,20.41210560206052801030264005151320025757,"runs N,C,D,S,T and intersections",1
+base,5,10,304,304,"runs N,C,D,S,T and intersections",1
+base,5,11,13,13,"runs N,C,D,S,T and intersections",1
+base,5,12,0,0,"runs N,C,D,S,T and intersections",1
+base,6,2,672,672,"runs N,C,D,S,T and intersections",1
+base,6,3,614,614,"runs N,C,D,S,T and intersections",1
+base,6,4,543,543,"runs N,C,D,S,T and intersections",1
+base,6,5,614,614,"runs N,C,D,S,T and intersections",1
+base,6,6,614,614,"runs N,C,D,S,T and intersections",1
+base,6,7,71,71,"runs N,C,D,S,T and intersections",1
+base,6,8,10.6,10.56547619047619047619047619047619047619,"runs N,C,D,S,T and intersections",1
+base,6,9,11.6,11.56351791530944625407166123778501628664,"runs N,C,D,S,T and intersections",1
+base,6,10,71,71,"runs N,C,D,S,T and intersections",1
+base,6,11,0,0,"runs N,C,D,S,T and intersections",1
+base,6,12,0,0,"runs N,C,D,S,T and intersections",1
+base,7,2,2177,2177,"runs N,C,D,S,T and intersections",1
+base,7,3,1667,1667,"runs N,C,D,S,T and intersections",1
+base,7,4,1074,1074,"runs N,C,D,S,T and intersections",1
+base,7,5,1661,1661,"runs N,C,D,S,T and intersections",1
+base,7,6,1628,1628,"runs N,C,D,S,T and intersections",1
+base,7,7,593,593,"runs N,C,D,S,T and intersections",1
+base,7,8,27.2,27.23932016536518144235186035829122645843,"runs N,C,D,S,T and intersections",1
+base,7,9,35.6,35.57288542291541691661667666466706658668,"runs N,C,D,S,T and intersections",1
+base,7,10,551,551,"runs N,C,D,S,T and intersections",1
+base,7,11,42,42,"runs N,C,D,S,T and intersections",1
+base,7,12,3,3,"runs N,C,D,S,T and intersections",1
+cap,1,1,0.5,0.5,cap and cap_matrices,1
+cap,1,2,0.85225,0.852245277701067,cap and cap_matrices,1
+cap,1,3,0.85828,0.858276347368318,cap and cap_matrices,1
+cap,1,4,0.86222,0.862218785408515,cap and cap_matrices,1
+cap,1,5,0.71,0.7076682998490552010764882388980486187200,cap and cap_matrices,1
+cap,1,6,60.47,60.47089794443260439953998956979059209873,cap and cap_matrices,1
+cap,1,7,---,,cap and cap_matrices,1
+cap,1,8,---,,cap and cap_matrices,1
+cap,1,9,---,,cap and cap_matrices,1
+cap,2,1,1.0,1,cap and cap_matrices,1
+cap,2,2,0.73576,0.735758882342885,cap and cap_matrices,1
+cap,2,3,0.74538,0.745381821046242,cap and cap_matrices,1
+cap,2,4,0.75185,0.751853263896897,cap and cap_matrices,1
+cap,2,5,1.31,1.307892970685528358659342163049948016017,cap and cap_matrices,1
+cap,2,6,59.79,59.79067086897910833197910716687960103981,cap and cap_matrices,1
+cap,2,7,1.17,1.165769667885817332034081578081714537953,cap and cap_matrices,1
+cap,2,8,1.23,1.229974956754217681645471276580705113602,cap and cap_matrices,1
+cap,2,9,1.27,1.268532566316336318782605133725101997675,cap and cap_matrices,1
+cap,3,1,2.0,2,cap and cap_matrices,1
+cap,3,2,0.56767,0.567667641618306,cap and cap_matrices,1
+cap,3,3,0.58018,0.580176456412469,cap and cap_matrices,1
+cap,3,4,0.58909,0.589088493352806,cap and cap_matrices,1
+cap,3,5,2.20,2.203545503933056831832285755631272143586,cap and cap_matrices,1
+cap,3,6,58.40,58.39550616008676431278438061400419801314,cap and cap_matrices,1
+cap,3,7,1.94,1.943861525731034602579853771169928800196,cap and cap_matrices,1
+cap,3,8,2.07,2.065362655485907501260908210236297270871,cap and cap_matrices,1
+cap,3,9,2.13,2.130768893131000333049001405121948073116,cap and cap_matrices,1
+cap,4,1,4.0,4,cap and cap_matrices,1
+cap,4,2,0.37729,0.377289454861092,cap and cap_matrices,1
+cap,4,3,0.38876,0.388755963791628,cap and cap_matrices,1
+cap,4,4,0.39791,0.397907843714398,cap and cap_matrices,1
+cap,4,5,3.04,3.039180868375360599633733707648740625052,cap and cap_matrices,1
+cap,4,6,55.61,55.61302103727388730719241084457585490478,cap and cap_matrices,1
+cap,4,7,2.58,2.580022935271585731829169964574309271139,cap and cap_matrices,1
+cap,4,8,2.81,2.810091846997990584085206605924758256839,cap and cap_matrices,1
+cap,4,9,2.92,2.920973808982780462264978660772048167953,cap and cap_matrices,1
+cap,5,1,8.0,8,cap and cap_matrices,1
+cap,5,2,0.21876,0.218760483207122,cap and cap_matrices,1
+cap,5,3,0.22522,0.225217445462519,cap and cap_matrices,1
+cap,5,4,0.23146,0.231463017067563,cap and cap_matrices,1
+cap,5,5,2.95,2.951612723072823301325910366465842887524,cap and cap_matrices,1
+cap,5,6,50.83,50.83208064105747264170596389695493950224,cap and cap_matrices,1
+cap,5,7,2.22,2.222184091591475899432423779792162547240,cap and cap_matrices,1
+cap,5,8,2.63,2.629961111226772291077110922293034450253,cap and cap_matrices,1
+cap,5,9,2.79,2.790830658697892503736695878208906381026,cap and cap_matrices,1
+cap,6,1,16.0,16,cap and cap_matrices,1
+cap,6,2,0.11719,0.117187500879181,cap and cap_matrices,1
+cap,6,3,0.11950,0.119504184903355,cap and cap_matrices,1
+cap,6,4,0.12232,0.122315046962853,cap and cap_matrices,1
+cap,6,5,1.98,1.976903685797067439933853449314259546269,cap and cap_matrices,1
+cap,6,6,45.18,45.18114486676535845958455116144085986160,cap and cap_matrices,1
+cap,6,7,1.40,1.401593210986140086375868979691517641723,cap and cap_matrices,1
+cap,6,8,1.58,1.576022586328963498292490549540791589605,cap and cap_matrices,1
+cap,6,9,1.80,1.802713340175676704383401264009157227781,cap and cap_matrices,1
+cap,7,1,32.0,32,cap and cap_matrices,1
+cap,7,2,0.06055,0.060546875,cap and cap_matrices,1
+cap,7,3,0.06120,0.0612029449742164,cap and cap_matrices,1
+cap,7,4,0.06215,0.0621488468370893,cap and cap_matrices,1
+cap,7,5,1.08,1.083573634834828387096774193548387096774,cap and cap_matrices,1
+cap,7,6,40.95,40.95390187435786772986811403709013981654,cap and cap_matrices,1
+cap,7,7,---,,cap and cap_matrices,1
+cap,7,8,---,,cap and cap_matrices,1
+cap,7,9,---,,cap and cap_matrices,1
+cap,8,1,64.0,64,cap and cap_matrices,1
+cap,8,2,0.03076,0.03076171875,cap and cap_matrices,1
+cap,8,3,0.03093,0.0309327720414168,cap and cap_matrices,1
+cap,8,4,0.03121,0.031205565753446,cap and cap_matrices,1
+cap,8,5,0.56,0.5560589536850895238095238095238095238095,cap and cap_matrices,1
+cap,8,6,38.54,38.53879604655502644733743578862805487564,cap and cap_matrices,1
+cap,8,7,---,,cap and cap_matrices,1
+cap,8,8,---,,cap and cap_matrices,1
+cap,8,9,---,,cap and cap_matrices,1
+certificate,1,2,1,1,certificates constant,1
+certificate,1,3,2018,2018,certificates constant,1
+certificate,1,4,1718,1718,certificates constant,1
+certificate,1,5,209,209,certificates constant,1
+certificate,1,6,1109,1109,certificates constant,1
+certificate,1,7,700,700,certificates constant,1
+certificate,1,8,81,81,certificates constant,1
+certificate,1,9,69,69,certificates constant,1
+certificate,2,2,2,2,certificates constant,1
+certificate,2,3,2018,2018,certificates constant,1
+certificate,2,4,1922,1922,certificates constant,1
+certificate,2,5,21,21,certificates constant,1
+certificate,2,6,1730,1730,certificates constant,1
+certificate,2,7,267,267,certificates constant,1
+certificate,2,8,26,26,certificates constant,1
+certificate,2,9,24,24,certificates constant,1
+certificate,3,2,4,4,certificates constant,1
+certificate,3,3,2018,2018,certificates constant,1
+certificate,3,4,1981,1981,certificates constant,1
+certificate,3,5,0,0,certificates constant,1
+certificate,3,6,1924,1924,certificates constant,1
+certificate,3,7,94,94,certificates constant,1
+certificate,3,8,8,8,certificates constant,1
+certificate,3,9,6,6,certificates constant,1
+certificate,4,2,8,8,certificates constant,1
+certificate,4,3,2018,2018,certificates constant,1
+certificate,4,4,2004,2004,certificates constant,1
+certificate,4,5,0,0,certificates constant,1
+certificate,4,6,1983,1983,certificates constant,1
+certificate,4,7,35,35,certificates constant,1
+certificate,4,8,4,4,certificates constant,1
+certificate,4,9,6,6,certificates constant,1
+certificate,5,2,1,1,certificates constant,1
+certificate,5,3,2837,2837,certificates constant,1
+certificate,5,4,2103,2103,certificates constant,1
+certificate,5,5,469,469,certificates constant,1
+certificate,5,6,861,861,certificates constant,1
+certificate,5,7,1507,1507,certificates constant,1
+certificate,5,8,159,159,certificates constant,1
+certificate,5,9,177,177,certificates constant,1
+certificate,6,2,2,2,certificates constant,1
+certificate,6,3,2837,2837,certificates constant,1
+certificate,6,4,2640,2640,certificates constant,1
+certificate,6,5,70,70,certificates constant,1
+certificate,6,6,2085,2085,certificates constant,1
+certificate,6,7,682,682,certificates constant,1
+certificate,6,8,72,72,certificates constant,1
+certificate,6,9,46,46,certificates constant,1
+certificate,7,2,4,4,certificates constant,1
+certificate,7,3,2837,2837,certificates constant,1
+certificate,7,4,2786,2786,certificates constant,1
+certificate,7,5,3,3,certificates constant,1
+certificate,7,6,2666,2666,certificates constant,1
+certificate,7,7,168,168,certificates constant,1
+certificate,7,8,12,12,certificates constant,1
+certificate,7,9,13,13,certificates constant,1
+certificate,8,2,8,8,certificates constant,1
+certificate,8,3,2837,2837,certificates constant,1
+certificate,8,4,2814,2814,certificates constant,1
+certificate,8,5,0,0,certificates constant,1
+certificate,8,6,2785,2785,certificates constant,1
+certificate,8,7,52,52,certificates constant,1
+certificate,8,8,4,4,certificates constant,1
+certificate,8,9,5,5,certificates constant,1
+certificate,9,2,1,1,certificates constant,1
+certificate,9,3,281,281,certificates constant,1
+certificate,9,4,199,199,certificates constant,1
+certificate,9,5,43,43,certificates constant,1
+certificate,9,6,100,100,certificates constant,1
+certificate,9,7,138,138,certificates constant,1
+certificate,9,8,12,12,certificates constant,1
+certificate,9,9,13,13,certificates constant,1
+certificate,10,2,2,2,certificates constant,1
+certificate,10,3,281,281,certificates constant,1
+certificate,10,4,249,249,certificates constant,1
+certificate,10,5,16,16,certificates constant,1
+certificate,10,6,198,198,certificates constant,1
+certificate,10,7,67,67,certificates constant,1
+certificate,10,8,7,7,certificates constant,1
+certificate,10,9,3,3,certificates constant,1
+certificate,11,2,4,4,certificates constant,1
+certificate,11,3,281,281,certificates constant,1
+certificate,11,4,270,270,certificates constant,1
+certificate,11,5,3,3,certificates constant,1
+certificate,11,6,253,253,certificates constant,1
+certificate,11,7,25,25,certificates constant,1
+certificate,11,8,2,2,certificates constant,1
+certificate,11,9,4,4,certificates constant,1
+certificate,12,2,8,8,certificates constant,1
+certificate,12,3,281,281,certificates constant,1
+certificate,12,4,276,276,certificates constant,1
+certificate,12,5,0,0,certificates constant,1
+certificate,12,6,268,268,certificates constant,1
+certificate,12,7,13,13,certificates constant,1
+certificate,12,8,0,0,certificates constant,1
+certificate,12,9,1,1,certificates constant,1
+certificate,13,2,1,1,certificates constant,1
+certificate,13,3,43,43,certificates constant,1
+certificate,13,4,8,8,certificates constant,1
+certificate,13,5,26,26,certificates constant,1
+certificate,13,6,0,0,certificates constant,1
+certificate,13,7,17,17,certificates constant,1
+certificate,13,8,1,1,certificates constant,1
+certificate,13,9,6,6,certificates constant,1
+certificate,14,2,2,2,certificates constant,1
+certificate,14,3,43,43,certificates constant,1
+certificate,14,4,20,20,certificates constant,1
+certificate,14,5,15,15,certificates constant,1
+certificate,14,6,3,3,certificates constant,1
+certificate,14,7,25,25,certificates constant,1
+certificate,14,8,2,2,certificates constant,1
+certificate,14,9,1,1,certificates constant,1
+certificate,15,2,4,4,certificates constant,1
+certificate,15,3,43,43,certificates constant,1
+certificate,15,4,37,37,certificates constant,1
+certificate,15,5,1,1,certificates constant,1
+certificate,15,6,21,21,certificates constant,1
+certificate,15,7,21,21,certificates constant,1
+certificate,15,8,2,2,certificates constant,1
+certificate,15,9,1,1,certificates constant,1
+certificate,16,2,8,8,certificates constant,1
+certificate,16,3,43,43,certificates constant,1
+certificate,16,4,43,43,certificates constant,1
+certificate,16,5,0,0,certificates constant,1
+certificate,16,6,38,38,certificates constant,1
+certificate,16,7,5,5,certificates constant,1
+certificate,16,8,0,0,certificates constant,1
+certificate,16,9,0,0,certificates constant,1
+certificate,17,2,1,1,certificates constant,1
+certificate,17,3,1553,1553,certificates constant,1
+certificate,17,4,1236,1236,certificates constant,1
+certificate,17,5,215,215,certificates constant,1
+certificate,17,6,768,768,certificates constant,1
+certificate,17,7,570,570,certificates constant,1
+certificate,17,8,61,61,certificates constant,1
+certificate,17,9,54,54,certificates constant,1
+certificate,18,2,2,2,certificates constant,1
+certificate,18,3,1553,1553,certificates constant,1
+certificate,18,4,1450,1450,certificates constant,1
+certificate,18,5,22,22,certificates constant,1
+certificate,18,6,1243,1243,certificates constant,1
+certificate,18,7,288,288,certificates constant,1
+certificate,18,8,24,24,certificates constant,1
+certificate,18,9,22,22,certificates constant,1
+certificate,19,2,4,4,certificates constant,1
+certificate,19,3,1553,1553,certificates constant,1
+certificate,19,4,1519,1519,certificates constant,1
+certificate,19,5,0,0,certificates constant,1
+certificate,19,6,1452,1452,certificates constant,1
+certificate,19,7,101,101,certificates constant,1
+certificate,19,8,5,5,certificates constant,1
+certificate,19,9,6,6,certificates constant,1
+certificate,20,2,8,8,certificates constant,1
+certificate,20,3,1553,1553,certificates constant,1
+certificate,20,4,1534,1534,certificates constant,1
+certificate,20,5,0,0,certificates constant,1
+certificate,20,6,1518,1518,certificates constant,1
+certificate,20,7,35,35,certificates constant,1
+certificate,20,8,3,3,certificates constant,1
+certificate,20,9,3,3,certificates constant,1
+certificate,21,2,1,1,certificates constant,1
+certificate,21,3,614,614,certificates constant,1
+certificate,21,4,543,543,certificates constant,1
+certificate,21,5,42,42,certificates constant,1
+certificate,21,6,373,373,certificates constant,1
+certificate,21,7,199,199,certificates constant,1
+certificate,21,8,28,28,certificates constant,1
+certificate,21,9,17,17,certificates constant,1
+certificate,22,2,2,2,certificates constant,1
+certificate,22,3,614,614,certificates constant,1
+certificate,22,4,601,601,certificates constant,1
+certificate,22,5,1,1,certificates constant,1
+certificate,22,6,554,554,certificates constant,1
+certificate,22,7,59,59,certificates constant,1
+certificate,22,8,4,4,certificates constant,1
+certificate,22,9,7,7,certificates constant,1
+certificate,23,2,4,4,certificates constant,1
+certificate,23,3,614,614,certificates constant,1
+certificate,23,4,611,611,certificates constant,1
+certificate,23,5,0,0,certificates constant,1
+certificate,23,6,598,598,certificates constant,1
+certificate,23,7,16,16,certificates constant,1
+certificate,23,8,1,1,certificates constant,1
+certificate,23,9,3,3,certificates constant,1
+certificate,24,2,8,8,certificates constant,1
+certificate,24,3,614,614,certificates constant,1
+certificate,24,4,613,613,certificates constant,1
+certificate,24,5,0,0,certificates constant,1
+certificate,24,6,609,609,certificates constant,1
+certificate,24,7,5,5,certificates constant,1
+certificate,24,8,0,0,certificates constant,1
+certificate,24,9,1,1,certificates constant,1
+certificate,25,2,1,1,certificates constant,1
+certificate,25,3,1667,1667,certificates constant,1
+certificate,25,4,1074,1074,certificates constant,1
+certificate,25,5,404,404,certificates constant,1
+certificate,25,6,449,449,certificates constant,1
+certificate,25,7,814,814,certificates constant,1
+certificate,25,8,99,99,certificates constant,1
+certificate,25,9,127,127,certificates constant,1
+certificate,26,2,2,2,certificates constant,1
+certificate,26,3,1667,1667,certificates constant,1
+certificate,26,4,1423,1423,certificates constant,1
+certificate,26,5,66,66,certificates constant,1
+certificate,26,6,1046,1046,certificates constant,1
+certificate,26,7,555,555,certificates constant,1
+certificate,26,8,60,60,certificates constant,1
+certificate,26,9,52,52,certificates constant,1
+certificate,27,2,4,4,certificates constant,1
+certificate,27,3,1667,1667,certificates constant,1
+certificate,27,4,1571,1571,certificates constant,1
+certificate,27,5,2,2,certificates constant,1
+certificate,27,6,1431,1431,certificates constant,1
+certificate,27,7,234,234,certificates constant,1
+certificate,27,8,26,26,certificates constant,1
+certificate,27,9,21,21,certificates constant,1
+certificate,28,2,8,8,certificates constant,1
+certificate,28,3,1667,1667,certificates constant,1
+certificate,28,4,1622,1622,certificates constant,1
+certificate,28,5,0,0,certificates constant,1
+certificate,28,6,1576,1576,certificates constant,1
+certificate,28,7,91,91,certificates constant,1
+certificate,28,8,11,11,certificates constant,1
+certificate,28,9,8,8,certificates constant,1
+coarse,1,1,2,2,small_grid gains,1
+coarse,1,2,5.500,5.5,small_grid gains,1
+coarse,1,3,0.000,0,small_grid gains,1
+coarse,1,4,0.000,0,small_grid gains,1
+coarse,1,5,5.344,5.3443180272606,small_grid gains,1
+coarse,1,6,0.000,0,small_grid gains,1
+coarse,1,7,0.000,0,small_grid gains,1
+coarse,1,8,6.000,6,small_grid gains,1
+coarse,1,9,0.000,0,small_grid gains,1
+coarse,1,10,0.000,0,small_grid gains,1
+coarse,2,1,4,4,small_grid gains,1
+coarse,2,2,9.870,9.8696938456699,small_grid gains,1
+coarse,2,3,-0.895,-0.8952359905587609855515924583149000618443,small_grid gains,1
+coarse,2,4,-3.334,-3.333500365918076570780547905154813944316,small_grid gains,1
+coarse,2,5,9.309,9.3087881214406,small_grid gains,1
+coarse,2,6,-0.323,-0.3229303666087510555416351263333642657885,small_grid gains,1
+coarse,2,7,-2.087,-2.087120243569717706402524142117494422127,small_grid gains,1
+coarse,2,8,9.870,9.8696938456699,small_grid gains,1
+coarse,2,9,-0.462,-0.4615212385314700632750749934343102475331,small_grid gains,1
+coarse,2,10,-2.453,-2.453363962435705266961532689939529654277,small_grid gains,1
+coarse,3,1,8,8,small_grid gains,1
+coarse,3,2,17.381,17.381423907785,small_grid gains,1
+coarse,3,3,1.301,1.300582760769959888464941141461973849779,small_grid gains,1
+coarse,3,4,0.210,0.2100186934089447339128162708515914700993,small_grid gains,1
+coarse,3,5,16.930,16.930030248283,small_grid gains,1
+coarse,3,6,1.966,1.966182916759758067654752394914545995101,small_grid gains,1
+coarse,3,7,1.123,1.122838133123117903145648156163281390719,small_grid gains,1
+coarse,3,8,17.381,17.381423907785,small_grid gains,1
+coarse,3,9,1.301,1.300582760769959888464941141461973849779,small_grid gains,1
+coarse,3,10,0.210,0.2100186934089447339128162708515914700993,small_grid gains,1
+coarse,4,1,16,16,small_grid gains,1
+coarse,4,2,32.100,32.100234289202,small_grid gains,1
+coarse,4,3,1.850,1.850333877845866851288984836481971044814,small_grid gains,1
+coarse,4,4,1.351,1.350794456636906184288047797144656358897,small_grid gains,1
+coarse,4,5,31.920,31.919679821685,small_grid gains,1
+coarse,4,6,1.458,1.458487230250120003146966020998683133239,small_grid gains,1
+coarse,4,7,1.597,1.596932579792686924359297114417439803825,small_grid gains,1
+coarse,4,8,32.100,32.100234289202,small_grid gains,1
+coarse,4,9,1.850,1.850333877845866851288984836481971044814,small_grid gains,1
+coarse,4,10,1.351,1.350794456636906184288047797144656358897,small_grid gains,1
+coarse,5,1,32,32,small_grid gains,1
+coarse,5,2,61.234,61.234237287694,small_grid gains,1
+coarse,5,3,1.996,1.995740046587623244771063583577168331278,small_grid gains,1
+coarse,5,4,2.208,2.208274490825984794034571389613591798923,small_grid gains,1
+coarse,5,5,61.154,61.15429628877,small_grid gains,1
+coarse,5,6,2.093,2.093356380567302712201608792905431024383,small_grid gains,1
+coarse,5,7,2.326,2.326202940927688493843693231833732587542,small_grid gains,1
+coarse,5,8,61.234,61.234237287694,small_grid gains,1
+coarse,5,9,1.996,1.995740046587623244771063583577168331278,small_grid gains,1
+coarse,5,10,2.208,2.208274490825984794034571389613591798923,small_grid gains,1
+coarse,6,1,64,64,small_grid gains,1
+coarse,6,2,119.128,119.12835669158,small_grid gains,1
+coarse,6,3,2.053,2.053327920826503108250792786865259220565,small_grid gains,1
+coarse,6,4,2.816,2.815882681882992281563595135286252723396,small_grid gains,1
+coarse,6,5,119.128,119.12835669158,small_grid gains,1
+coarse,6,6,2.053,2.053327920826503108250792786865259220565,small_grid gains,1
+coarse,6,7,2.805,2.804545695572532603874327803303122707340,small_grid gains,1
+coarse,6,8,119.128,119.12835669158,small_grid gains,1
+coarse,6,9,2.053,2.053327920826503108250792786865259220565,small_grid gains,1
+coarse,6,10,2.816,2.815882681882992281563595135286252723396,small_grid gains,1
+coarse,7,1,128,128,small_grid gains,1
+coarse,7,2,233.564,233.56390206512,small_grid gains,1
+coarse,7,3,2.222,2.222184091595161704205999563331945483750,small_grid gains,1
+coarse,7,4,3.576,3.576430796031583795694692852084486931856,small_grid gains,1
+coarse,7,5,233.564,233.56390206512,small_grid gains,1
+coarse,7,6,2.222,2.222184091595161704205999563331945483750,small_grid gains,1
+coarse,7,7,3.576,3.576430796031583795694692852084486931856,small_grid gains,1
+coarse,7,8,233.564,233.56390206512,small_grid gains,1
+coarse,7,9,2.222,2.222184091595161704205999563331945483750,small_grid gains,1
+coarse,7,10,3.576,3.576430796031583795694692852084486931856,small_grid gains,1
+coarse,8,1,256,256,small_grid gains,1
+coarse,8,2,460.814,460.81430643995,small_grid gains,1
+coarse,8,3,2.504,2.503544580427078932399955967709560154164,small_grid gains,1
+coarse,8,4,4.204,4.204387971512497947346878870693612191889,small_grid gains,1
+coarse,8,5,460.814,460.81430643995,small_grid gains,1
+coarse,8,6,2.504,2.503544580427078932399955967709560154164,small_grid gains,1
+coarse,8,7,4.204,4.204387971512497947346878870693612191889,small_grid gains,1
+coarse,8,8,460.814,460.81430643995,small_grid gains,1
+coarse,8,9,2.504,2.503544580427078932399955967709560154164,small_grid gains,1
+coarse,8,10,4.204,4.204387971512497947346878870693612191889,small_grid gains,1
+coarseroad,1,2,4,4,cap_roads all series,1
+coarseroad,1,3,-0.16,-0.162623831941000,cap_roads all series,1
+coarseroad,1,4,1.74,1.743972282465000,cap_roads all series,1
+coarseroad,1,5,1.75,1.748890525858000,cap_roads all series,1
+coarseroad,1,6,0.23,0.23437078491000,cap_roads all series,1
+coarseroad,1,7,-0.31,-0.314218185146000,cap_roads all series,1
+coarseroad,1,8,1.25,1.251738545006000,cap_roads all series,1
+coarseroad,1,9,0.21,0.211010930837000,cap_roads all series,1
+coarseroad,2,2,4,4,cap_roads all series,1
+coarseroad,2,3,-0.42,-0.415121846927000,cap_roads all series,1
+coarseroad,2,4,1.35,1.348624669367000,cap_roads all series,1
+coarseroad,2,5,4.84,4.838116983083000,cap_roads all series,1
+coarseroad,2,6,11.75,11.75478780874000,cap_roads all series,1
+coarseroad,2,7,-0.28,-0.280481743077000,cap_roads all series,1
+coarseroad,2,8,1.08,1.080735516727000,cap_roads all series,1
+coarseroad,2,9,-0.05,-0.050957151564000,cap_roads all series,1
+coarseroad,3,2,8,8,cap_roads all series,1
+coarseroad,3,3,0.42,0.421408368127000,cap_roads all series,1
+coarseroad,3,4,0.37,0.372362475044000,cap_roads all series,1
+coarseroad,3,5,4.66,4.664641889900000,cap_roads all series,1
+coarseroad,3,6,1.51,1.51156948538000,cap_roads all series,1
+coarseroad,3,7,0.51,0.514123419093000,cap_roads all series,1
+coarseroad,3,8,0.64,0.644261608901000,cap_roads all series,1
+coarseroad,3,9,-0.11,-0.105704618840000,cap_roads all series,1
+coarseroad,4,2,8,8,cap_roads all series,1
+coarseroad,4,3,0.47,0.469581094196000,cap_roads all series,1
+coarseroad,4,4,0.50,0.499876318341000,cap_roads all series,1
+coarseroad,4,5,4.76,4.758312531103000,cap_roads all series,1
+coarseroad,4,6,0.88,0.87731311097000,cap_roads all series,1
+coarseroad,4,7,0.33,0.334642848518000,cap_roads all series,1
+coarseroad,4,8,1.01,1.005250172188000,cap_roads all series,1
+coarseroad,4,9,-0.35,-0.352723681710000,cap_roads all series,1
+coarseroad,5,2,16,16,cap_roads all series,1
+coarseroad,5,3,0.15,0.146770048068000,cap_roads all series,1
+coarseroad,5,4,0.34,0.338643414462000,cap_roads all series,1
+coarseroad,5,5,0.84,0.838699210441000,cap_roads all series,1
+coarseroad,5,6,3.70,3.696365770989000,cap_roads all series,1
+coarseroad,5,7,0.24,0.244898785369000,cap_roads all series,1
+coarseroad,5,8,0.34,0.337415909454000,cap_roads all series,1
+coarseroad,5,9,-0.07,-0.068691501092000,cap_roads all series,1
+coarseroad,6,2,16,16,cap_roads all series,1
+coarseroad,6,3,0.15,0.146242455023000,cap_roads all series,1
+coarseroad,6,4,0.54,0.541521759057000,cap_roads all series,1
+coarseroad,6,5,1.26,1.257854975634000,cap_roads all series,1
+coarseroad,6,6,2.11,2.111829691523000,cap_roads all series,1
+coarseroad,6,7,0.32,0.321492937716000,cap_roads all series,1
+coarseroad,6,8,-0.22,-0.2157017438273000,cap_roads all series,1
+coarseroad,6,9,0.23,0.233838325763000,cap_roads all series,1
+coarseroad,7,2,32,32,cap_roads all series,1
+coarseroad,7,3,0.09,0.0908411792608000,cap_roads all series,1
+coarseroad,7,4,0.10,0.0971295558256000,cap_roads all series,1
+coarseroad,7,5,0.66,0.658370754608000,cap_roads all series,1
+coarseroad,7,6,1.10,1.101112544150000,cap_roads all series,1
+coarseroad,7,7,0.15,0.1476155078234000,cap_roads all series,1
+coarseroad,7,8,-0.07,-0.0747012021845000,cap_roads all series,1
+coarseroad,7,9,0.15,0.1520232912328000,cap_roads all series,1
+coarseroad,8,2,32,32,cap_roads all series,1
+coarseroad,8,3,0.15,0.1510221791856000,cap_roads all series,1
+coarseroad,8,4,0.02,0.0221703701149000,cap_roads all series,1
+coarseroad,8,5,0.55,0.545817323444000,cap_roads all series,1
+coarseroad,8,6,0.43,0.431749807681000,cap_roads all series,1
+coarseroad,8,7,0.27,0.2731467617712000,cap_roads all series,1
+coarseroad,8,8,0.32,0.3220898178257000,cap_roads all series,1
+coarseroad,8,9,0.15,0.1481415717675000,cap_roads all series,1
+compare,1,2,4,4,cap_roads all series,1
+compare,1,3,4:2,4:2,cap_roads all series,1
+compare,1,4,12:10,12:10,cap_roads all series,1
+compare,1,5,1:0,1:0,cap_roads all series,1
+compare,1,6,1:1,1:1,cap_roads all series,1
+compare,1,7,8:2,8:2,cap_roads all series,1
+compare,1,8,0:2,0:2,cap_roads all series,1
+compare,1,9,11:13,11:13,cap_roads all series,1
+compare,2,2,4,4,cap_roads all series,1
+compare,2,3,4:2,4:2,cap_roads all series,1
+compare,2,4,13:14,13:14,cap_roads all series,1
+compare,2,5,2:0,2:0,cap_roads all series,1
+compare,2,6,1:1,1:1,cap_roads all series,1
+compare,2,7,9:3,9:3,cap_roads all series,1
+compare,2,8,0:1,0:1,cap_roads all series,1
+compare,2,9,11:6,11:6,cap_roads all series,1
+compare,3,2,8,8,cap_roads all series,1
+compare,3,3,3:3,3:3,cap_roads all series,1
+compare,3,4,6:6,6:6,cap_roads all series,1
+compare,3,5,1:0,1:0,cap_roads all series,1
+compare,3,6,0:0,0:0,cap_roads all series,1
+compare,3,7,5:1,5:1,cap_roads all series,1
+compare,3,8,0:1,0:1,cap_roads all series,1
+compare,3,9,9:9,9:9,cap_roads all series,1
+compare,4,2,8,8,cap_roads all series,1
+compare,4,3,6:4,6:4,cap_roads all series,1
+compare,4,4,7:9,7:9,cap_roads all series,1
+compare,4,5,2:1,2:1,cap_roads all series,1
+compare,4,6,1:1,1:1,cap_roads all series,1
+compare,4,7,4:4,4:4,cap_roads all series,1
+compare,4,8,0:1,0:1,cap_roads all series,1
+compare,4,9,10:9,10:9,cap_roads all series,1
+compare,5,2,16,16,cap_roads all series,1
+compare,5,3,3:2,3:2,cap_roads all series,1
+compare,5,4,2:3,2:3,cap_roads all series,1
+compare,5,5,0:0,0:0,cap_roads all series,1
+compare,5,6,0:0,0:0,cap_roads all series,1
+compare,5,7,2:1,2:1,cap_roads all series,1
+compare,5,8,1:0,1:0,cap_roads all series,1
+compare,5,9,3:7,3:7,cap_roads all series,1
+compare,6,2,16,16,cap_roads all series,1
+compare,6,3,2:3,2:3,cap_roads all series,1
+compare,6,4,2:4,2:4,cap_roads all series,1
+compare,6,5,2:1,2:1,cap_roads all series,1
+compare,6,6,0:0,0:0,cap_roads all series,1
+compare,6,7,0:2,0:2,cap_roads all series,1
+compare,6,8,1:0,1:0,cap_roads all series,1
+compare,6,9,4:9,4:9,cap_roads all series,1
+compare,7,2,32,32,cap_roads all series,1
+compare,7,3,0:1,0:1,cap_roads all series,1
+compare,7,4,1:0,1:0,cap_roads all series,1
+compare,7,5,1:0,1:0,cap_roads all series,1
+compare,7,6,0:0,0:0,cap_roads all series,1
+compare,7,7,2:0,2:0,cap_roads all series,1
+compare,7,8,0:0,0:0,cap_roads all series,1
+compare,7,9,1:2,1:2,cap_roads all series,1
+compare,8,2,32,32,cap_roads all series,1
+compare,8,3,0:1,0:1,cap_roads all series,1
+compare,8,4,0:1,0:1,cap_roads all series,1
+compare,8,5,0:0,0:0,cap_roads all series,1
+compare,8,6,0:0,0:0,cap_roads all series,1
+compare,8,7,0:0,0:0,cap_roads all series,1
+compare,8,8,0:0,0:0,cap_roads all series,1
+compare,8,9,1:2,1:2,cap_roads all series,1
+fixed,1,3,1718,1718,runs nested grids C,1
+fixed,1,4,1922,1922,runs nested grids C,1
+fixed,1,5,1981,1981,runs nested grids C,1
+fixed,1,6,2004,2004,runs nested grids C,1
+fixed,1,7,2013,2013,runs nested grids C,1
+fixed,1,8,2017,2017,runs nested grids C,1
+fixed,1,9,2018,2018,runs nested grids C,1
+fixed,2,3,1718,1718,runs nested grids B,1
+fixed,2,4,1881,1881,runs nested grids B,1
+fixed,2,5,1975,1975,runs nested grids B,1
+fixed,2,6,1994,1994,runs nested grids B,1
+fixed,2,7,2008,2008,runs nested grids B,1
+fixed,2,8,2014,2014,runs nested grids B,1
+fixed,2,9,2018,2018,runs nested grids B,1
+fixed,3,3,1718,1718,runs nested grids Ss,1
+fixed,3,4,1870,1870,runs nested grids Ss,1
+fixed,3,5,1952,1952,runs nested grids Ss,1
+fixed,3,6,1990,1990,runs nested grids Ss,1
+fixed,3,7,2007,2007,runs nested grids Ss,1
+fixed,3,8,2015,2015,runs nested grids Ss,1
+fixed,3,9,2019,2019,runs nested grids Ss,1
+fixed,4,3,2103,2103,runs nested grids C,1
+fixed,4,4,2640,2640,runs nested grids C,1
+fixed,4,5,2786,2786,runs nested grids C,1
+fixed,4,6,2814,2814,runs nested grids C,1
+fixed,4,7,2830,2830,runs nested grids C,1
+fixed,4,8,2832,2832,runs nested grids C,1
+fixed,4,9,2837,2837,runs nested grids C,1
+fixed,5,3,2103,2103,runs nested grids B,1
+fixed,5,4,2548,2548,runs nested grids B,1
+fixed,5,5,2759,2759,runs nested grids B,1
+fixed,5,6,2814,2814,runs nested grids B,1
+fixed,5,7,2826,2826,runs nested grids B,1
+fixed,5,8,2832,2832,runs nested grids B,1
+fixed,5,9,2837,2837,runs nested grids B,1
+fixed,6,3,2103,2103,runs nested grids Ss,1
+fixed,6,4,2508,2508,runs nested grids Ss,1
+fixed,6,5,2732,2732,runs nested grids Ss,1
+fixed,6,6,2792,2792,runs nested grids Ss,1
+fixed,6,7,2816,2816,runs nested grids Ss,1
+fixed,6,8,2826,2826,runs nested grids Ss,1
+fixed,6,9,2831,2831,runs nested grids Ss,1
+fixed,7,3,199,199,runs nested grids C,1
+fixed,7,4,249,249,runs nested grids C,1
+fixed,7,5,270,270,runs nested grids C,1
+fixed,7,6,276,276,runs nested grids C,1
+fixed,7,7,279,279,runs nested grids C,1
+fixed,7,8,280,280,runs nested grids C,1
+fixed,7,9,281,281,runs nested grids C,1
+fixed,8,3,199,199,runs nested grids B,1
+fixed,8,4,247,247,runs nested grids B,1
+fixed,8,5,268,268,runs nested grids B,1
+fixed,8,6,275,275,runs nested grids B,1
+fixed,8,7,278,278,runs nested grids B,1
+fixed,8,8,280,280,runs nested grids B,1
+fixed,8,9,281,281,runs nested grids B,1
+fixed,9,3,199,199,runs nested grids Ss,1
+fixed,9,4,234,234,runs nested grids Ss,1
+fixed,9,5,259,259,runs nested grids Ss,1
+fixed,9,6,270,270,runs nested grids Ss,1
+fixed,9,7,275,275,runs nested grids Ss,1
+fixed,9,8,277,277,runs nested grids Ss,1
+fixed,9,9,279,279,runs nested grids Ss,1
+fixed,10,3,8,8,runs nested grids C,1
+fixed,10,4,20,20,runs nested grids C,1
+fixed,10,5,37,37,runs nested grids C,1
+fixed,10,6,43,43,runs nested grids C,1
+fixed,10,7,43,43,runs nested grids C,1
+fixed,10,8,43,43,runs nested grids C,1
+fixed,10,9,43,43,runs nested grids C,1
+fixed,11,3,8,8,runs nested grids B,1
+fixed,11,4,20,20,runs nested grids B,1
+fixed,11,5,34,34,runs nested grids B,1
+fixed,11,6,43,43,runs nested grids B,1
+fixed,11,7,43,43,runs nested grids B,1
+fixed,11,8,43,43,runs nested grids B,1
+fixed,11,9,43,43,runs nested grids B,1
+fixed,12,3,8,8,runs nested grids Ss,1
+fixed,12,4,17,17,runs nested grids Ss,1
+fixed,12,5,29,29,runs nested grids Ss,1
+fixed,12,6,39,39,runs nested grids Ss,1
+fixed,12,7,42,42,runs nested grids Ss,1
+fixed,12,8,43,43,runs nested grids Ss,1
+fixed,12,9,43,43,runs nested grids Ss,1
+fixed,13,3,1236,1236,runs nested grids C,1
+fixed,13,4,1450,1450,runs nested grids C,1
+fixed,13,5,1519,1519,runs nested grids C,1
+fixed,13,6,1534,1534,runs nested grids C,1
+fixed,13,7,1544,1544,runs nested grids C,1
+fixed,13,8,1546,1546,runs nested grids C,1
+fixed,13,9,1553,1553,runs nested grids C,1
+fixed,14,3,1236,1236,runs nested grids B,1
+fixed,14,4,1419,1419,runs nested grids B,1
+fixed,14,5,1505,1505,runs nested grids B,1
+fixed,14,6,1531,1531,runs nested grids B,1
+fixed,14,7,1545,1545,runs nested grids B,1
+fixed,14,8,1547,1547,runs nested grids B,1
+fixed,14,9,1553,1553,runs nested grids B,1
+fixed,15,3,1236,1236,runs nested grids Ss,1
+fixed,15,4,1388,1388,runs nested grids Ss,1
+fixed,15,5,1501,1501,runs nested grids Ss,1
+fixed,15,6,1532,1532,runs nested grids Ss,1
+fixed,15,7,1542,1542,runs nested grids Ss,1
+fixed,15,8,1545,1545,runs nested grids Ss,1
+fixed,15,9,1550,1550,runs nested grids Ss,1
+fixed,16,3,543,543,runs nested grids C,1
+fixed,16,4,601,601,runs nested grids C,1
+fixed,16,5,611,611,runs nested grids C,1
+fixed,16,6,613,613,runs nested grids C,1
+fixed,16,7,613,613,runs nested grids C,1
+fixed,16,8,614,614,runs nested grids C,1
+fixed,16,9,614,614,runs nested grids C,1
+fixed,17,3,543,543,runs nested grids B,1
+fixed,17,4,593,593,runs nested grids B,1
+fixed,17,5,608,608,runs nested grids B,1
+fixed,17,6,611,611,runs nested grids B,1
+fixed,17,7,614,614,runs nested grids B,1
+fixed,17,8,614,614,runs nested grids B,1
+fixed,17,9,614,614,runs nested grids B,1
+fixed,18,3,543,543,runs nested grids Ss,1
+fixed,18,4,587,587,runs nested grids Ss,1
+fixed,18,5,610,610,runs nested grids Ss,1
+fixed,18,6,612,612,runs nested grids Ss,1
+fixed,18,7,613,613,runs nested grids Ss,1
+fixed,18,8,614,614,runs nested grids Ss,1
+fixed,18,9,614,614,runs nested grids Ss,1
+fixed,19,3,1074,1074,runs nested grids C,1
+fixed,19,4,1423,1423,runs nested grids C,1
+fixed,19,5,1571,1571,runs nested grids C,1
+fixed,19,6,1622,1622,runs nested grids C,1
+fixed,19,7,1651,1651,runs nested grids C,1
+fixed,19,8,1660,1660,runs nested grids C,1
+fixed,19,9,1667,1667,runs nested grids C,1
+fixed,20,3,1074,1074,runs nested grids B,1
+fixed,20,4,1346,1346,runs nested grids B,1
+fixed,20,5,1538,1538,runs nested grids B,1
+fixed,20,6,1608,1608,runs nested grids B,1
+fixed,20,7,1637,1637,runs nested grids B,1
+fixed,20,8,1654,1654,runs nested grids B,1
+fixed,20,9,1667,1667,runs nested grids B,1
+fixed,21,3,1074,1074,runs nested grids Ss,1
+fixed,21,4,1343,1343,runs nested grids Ss,1
+fixed,21,5,1518,1518,runs nested grids Ss,1
+fixed,21,6,1600,1600,runs nested grids Ss,1
+fixed,21,7,1630,1630,runs nested grids Ss,1
+fixed,21,8,1645,1645,runs nested grids Ss,1
+fixed,21,9,1661,1661,runs nested grids Ss,1
+inputs,1,2,4566387,4566387,sources and coverage,1
+inputs,1,3,0,0,sources and coverage,1
+inputs,1,4,0,0,sources and coverage,1
+inputs,1,5,3,3,sources and coverage,1
+inputs,1,6,3,3,sources and coverage,1
+inputs,1,7,44133,44133,sources and coverage,1
+inputs,1,8,40743,40743,sources and coverage,1
+inputs,1,9,2181,2181,sources and coverage,1
+inputs,2,2,4802933,4802933,sources and coverage,1
+inputs,2,3,704000,704000,sources and coverage,1
+inputs,2,4,0,0,sources and coverage,1
+inputs,2,5,3,3,sources and coverage,1
+inputs,2,6,3,3,sources and coverage,1
+inputs,2,7,40302,40302,sources and coverage,1
+inputs,2,8,37624,37624,sources and coverage,1
+inputs,2,9,2903,2903,sources and coverage,1
+inputs,3,2,1024281,1024281,sources and coverage,1
+inputs,3,3,0,0,sources and coverage,1
+inputs,3,4,0,0,sources and coverage,1
+inputs,3,5,10,10,sources and coverage,1
+inputs,3,6,6,6,sources and coverage,1
+inputs,3,7,8912,8912,sources and coverage,1
+inputs,3,8,5129,5129,sources and coverage,1
+inputs,3,9,296,296,sources and coverage,1
+inputs,4,2,137928,137928,sources and coverage,1
+inputs,4,3,0,0,sources and coverage,1
+inputs,4,4,0,0,sources and coverage,1
+inputs,4,5,12,12,sources and coverage,1
+inputs,4,6,10,10,sources and coverage,1
+inputs,4,7,1397,1397,sources and coverage,1
+inputs,4,8,1055,1055,sources and coverage,1
+inputs,4,9,44,44,sources and coverage,1
+inputs,5,2,4023022,4023022,sources and coverage,1
+inputs,5,3,0,0,sources and coverage,1
+inputs,5,4,0,0,sources and coverage,1
+inputs,5,5,6,6,sources and coverage,1
+inputs,5,6,6,6,sources and coverage,1
+inputs,5,7,40282,40282,sources and coverage,1
+inputs,5,8,33032,33032,sources and coverage,1
+inputs,5,9,1703,1703,sources and coverage,1
+inputs,6,2,1784748,1784748,sources and coverage,1
+inputs,6,3,0,0,sources and coverage,1
+inputs,6,4,0,0,sources and coverage,1
+inputs,6,5,4,4,sources and coverage,1
+inputs,6,6,4,4,sources and coverage,1
+inputs,6,7,17876,17876,sources and coverage,1
+inputs,6,8,15714,15714,sources and coverage,1
+inputs,6,9,672,672,sources and coverage,1
+inputs,7,2,4323461,4323461,sources and coverage,1
+inputs,7,3,0,0,sources and coverage,1
+inputs,7,4,53298,53298,sources and coverage,1
+inputs,7,5,1,1,sources and coverage,1
+inputs,7,6,1,1,sources and coverage,1
+inputs,7,7,36209,36209,sources and coverage,1
+inputs,7,8,30397,30397,sources and coverage,1
+inputs,7,9,2177,2177,sources and coverage,1
+length,1,2,227/5058,227/5058,sensitivity chain length,1
+length,1,3,300/2181,300/2181,sensitivity chain length,1
+length,1,4,286/1170,286/1170,sensitivity chain length,1
+length,1,5,195/687,195/687,sensitivity chain length,1
+length,2,2,516/6195,516/6195,sensitivity chain length,1
+length,2,3,734/2903,734/2903,sensitivity chain length,1
+length,2,4,716/1693,716/1693,sensitivity chain length,1
+length,2,5,559/1058,559/1058,sensitivity chain length,1
+length,3,2,88/716,88/716,sensitivity chain length,1
+length,3,3,82/296,82/296,sensitivity chain length,1
+length,3,4,50/147,50/147,sensitivity chain length,1
+length,3,5,29/76,29/76,sensitivity chain length,1
+length,4,2,58/161,58/161,sensitivity chain length,1
+length,4,3,35/44,35/44,sensitivity chain length,1
+length,4,4,7/7,7/7,sensitivity chain length,1
+length,4,5,1/1,1/1,sensitivity chain length,1
+length,5,2,323/4267,323/4267,sensitivity chain length,1
+length,5,3,317/1703,317/1703,sensitivity chain length,1
+length,5,4,203/708,203/708,sensitivity chain length,1
+length,5,5,88/324,88/324,sensitivity chain length,1
+length,6,2,69/1580,69/1580,sensitivity chain length,1
+length,6,3,71/672,71/672,sensitivity chain length,1
+length,6,4,73/342,73/342,sensitivity chain length,1
+length,6,5,52/195,52/195,sensitivity chain length,1
+length,7,2,682/5235,682/5235,sensitivity chain length,1
+length,7,3,593/2177,593/2177,sensitivity chain length,1
+length,7,4,369/1119,369/1119,sensitivity chain length,1
+length,7,5,208/602,208/602,sensitivity chain length,1
+matches,1,2,2010,2010,runs matching controls,1
+matches,1,3,2009,2009,runs matching controls,1
+matches,1,4,5,5,runs matching controls,1
+matches,1,5,6,6,runs matching controls,1
+matches,1,6,2006,2006,runs matching controls,1
+matches,1,7,2012,2012,runs matching controls,1
+matches,1,8,4,4,runs matching controls,1
+matches,1,9,2,2,runs matching controls,1
+matches,1,10,2016,2016,runs matching controls,1
+matches,1,11,1982,1982,runs matching controls,1
+matches,2,2,2818,2818,runs matching controls,1
+matches,2,3,2830,2830,runs matching controls,1
+matches,2,4,12,12,runs matching controls,1
+matches,2,5,0,0,runs matching controls,1
+matches,2,6,2825,2825,runs matching controls,1
+matches,2,7,2821,2821,runs matching controls,1
+matches,2,8,4,4,runs matching controls,1
+matches,2,9,1,1,runs matching controls,1
+matches,2,10,2826,2826,runs matching controls,1
+matches,2,11,2793,2793,runs matching controls,1
+matches,3,2,278,278,runs matching controls,1
+matches,3,3,280,280,runs matching controls,1
+matches,3,4,2,2,runs matching controls,1
+matches,3,5,0,0,runs matching controls,1
+matches,3,6,280,280,runs matching controls,1
+matches,3,7,280,280,runs matching controls,1
+matches,3,8,2,2,runs matching controls,1
+matches,3,9,0,0,runs matching controls,1
+matches,3,10,279,279,runs matching controls,1
+matches,3,11,276,276,runs matching controls,1
+matches,4,2,43,43,runs matching controls,1
+matches,4,3,43,43,runs matching controls,1
+matches,4,4,0,0,runs matching controls,1
+matches,4,5,0,0,runs matching controls,1
+matches,4,6,43,43,runs matching controls,1
+matches,4,7,43,43,runs matching controls,1
+matches,4,8,0,0,runs matching controls,1
+matches,4,9,0,0,runs matching controls,1
+matches,4,10,43,43,runs matching controls,1
+matches,4,11,43,43,runs matching controls,1
+matches,5,2,1540,1540,runs matching controls,1
+matches,5,3,1542,1542,runs matching controls,1
+matches,5,4,4,4,runs matching controls,1
+matches,5,5,2,2,runs matching controls,1
+matches,5,6,1541,1541,runs matching controls,1
+matches,5,7,1541,1541,runs matching controls,1
+matches,5,8,2,2,runs matching controls,1
+matches,5,9,1,1,runs matching controls,1
+matches,5,10,1543,1543,runs matching controls,1
+matches,5,11,1525,1525,runs matching controls,1
+matches,6,2,614,614,runs matching controls,1
+matches,6,3,613,613,runs matching controls,1
+matches,6,4,0,0,runs matching controls,1
+matches,6,5,1,1,runs matching controls,1
+matches,6,6,613,613,runs matching controls,1
+matches,6,7,614,614,runs matching controls,1
+matches,6,8,0,0,runs matching controls,1
+matches,6,9,0,0,runs matching controls,1
+matches,6,10,614,614,runs matching controls,1
+matches,6,11,611,611,runs matching controls,1
+matches,7,2,1628,1628,runs matching controls,1
+matches,7,3,1644,1644,runs matching controls,1
+matches,7,4,21,21,runs matching controls,1
+matches,7,5,5,5,runs matching controls,1
+matches,7,6,1641,1641,runs matching controls,1
+matches,7,7,1633,1633,runs matching controls,1
+matches,7,8,8,8,runs matching controls,1
+matches,7,9,3,3,runs matching controls,1
+matches,7,10,1647,1647,runs matching controls,1
+matches,7,11,1599,1599,runs matching controls,1
+mesh,1,1,4,4,continuous integral bounds,1
+mesh,1,2,592,592,continuous integral bounds,1
+mesh,1,3,1.007546,1.007545532843273,continuous integral bounds,1
+mesh,1,4,0.616844,0.616843522893865,continuous integral bounds,1
+mesh,1,5,0.623156,0.6231558704208704359000107666660378752806,continuous integral bounds,1
+mesh,1,6,2.629593,2.629592850557974941412850837944068152383,continuous integral bounds,1
+mesh,2,1,8,8,continuous integral bounds,1
+mesh,2,2,1184,1184,continuous integral bounds,1
+mesh,2,3,1.012279,1.01227914223306,continuous integral bounds,1
+mesh,2,4,0.267999,0.2679993558030318,continuous integral bounds,1
+mesh,2,5,0.798328,0.7983278048213024413599175862122981386629,continuous integral bounds,1
+mesh,2,6,1.382894,1.382893786034256412722018556103465538259,continuous integral bounds,1
+mesh,3,1,16,16,continuous integral bounds,1
+mesh,3,2,2366,2366,continuous integral bounds,1
+mesh,3,3,1.015666,1.0156656971383762,continuous integral bounds,1
+mesh,3,4,0.036776,0.03677619763234341,continuous integral bounds,1
+mesh,3,5,0.979638,0.9796383245080503727207896680347541615311,continuous integral bounds,1
+mesh,3,6,1.054444,1.054444143346348559098221183502828893557,continuous integral bounds,1
+mesh,4,1,24,24,continuous integral bounds,1
+mesh,4,2,3548,3548,continuous integral bounds,1
+mesh,4,3,1.015940,1.0159403369523106,continuous integral bounds,1
+mesh,4,4,0.018264,0.018263589130462637,continuous integral bounds,1
+mesh,4,5,0.997718,0.9977184177034789606357383468431594668645,continuous integral bounds,1
+mesh,4,6,1.034840,1.034840233798070453531332655114778686059,continuous integral bounds,1
+mesh,5,1,48,48,continuous integral bounds,1
+mesh,5,2,7096,7096,continuous integral bounds,1
+mesh,5,3,1.016095,1.0160949423250327,continuous integral bounds,1
+mesh,5,4,0.006860,0.0068602785447286485,continuous integral bounds,1
+mesh,5,5,1.009172,1.009171743068116090973762576343049718393,continuous integral bounds,1
+mesh,5,6,1.023114,1.023113787892930629292291829606876442919,continuous integral bounds,1
+mesh,6,1,96,96,continuous integral bounds,1
+mesh,6,2,14190,14190,continuous integral bounds,1
+mesh,6,3,1.016179,1.0161786706688996,continuous integral bounds,1
+mesh,6,4,0.000803,0.0008027568948559272,continuous integral bounds,1
+mesh,6,5,1.015364,1.015363580553824415805661073627405983033,continuous integral bounds,1
+mesh,6,6,1.016995,1.016995070473756897938984979999190403396,continuous integral bounds,1
+motion,1,3,2181,2181,sensitivity observed_speeds,1
+motion,1,4,920,920,sensitivity observed_speeds,1
+motion,1,5,772,772,sensitivity observed_speeds,1
+motion,1,6,909,909,sensitivity observed_speeds,1
+motion,1,7,148,148,sensitivity observed_speeds,1
+motion,1,8,135,135,sensitivity observed_speeds,1
+motion,1,9,13,13,sensitivity observed_speeds,1
+motion,1,10,2,2,sensitivity observed_speeds,1
+motion,2,3,2181,2181,sensitivity equal_slew25,1
+motion,2,4,1959,1959,sensitivity equal_slew25,1
+motion,2,5,1686,1686,sensitivity equal_slew25,1
+motion,2,6,1938,1938,sensitivity equal_slew25,1
+motion,2,7,273,273,sensitivity equal_slew25,1
+motion,2,8,251,251,sensitivity equal_slew25,1
+motion,2,9,22,22,sensitivity equal_slew25,1
+motion,2,10,1,1,sensitivity equal_slew25,1
+motion,3,3,2181,2181,sensitivity observed_slew25,1
+motion,3,4,820,820,sensitivity observed_slew25,1
+motion,3,5,703,703,sensitivity observed_slew25,1
+motion,3,6,815,815,sensitivity observed_slew25,1
+motion,3,7,117,117,sensitivity observed_slew25,1
+motion,3,8,112,112,sensitivity observed_slew25,1
+motion,3,9,5,5,sensitivity observed_slew25,1
+motion,3,10,0,0,sensitivity observed_slew25,1
+motion,4,3,2121,2121,sensitivity secant_observed,1
+motion,4,4,1007,1007,sensitivity secant_observed,1
+motion,4,5,820,820,sensitivity secant_observed,1
+motion,4,6,994,994,sensitivity secant_observed,1
+motion,4,7,187,187,sensitivity secant_observed,1
+motion,4,8,174,174,sensitivity secant_observed,1
+motion,4,9,13,13,sensitivity secant_observed,1
+motion,4,10,0,0,sensitivity secant_observed,1
+motion,5,3,168,168,sensitivity near_equal_observed,1
+motion,5,4,78,78,sensitivity near_equal_observed,1
+motion,5,5,69,69,sensitivity near_equal_observed,1
+motion,5,6,78,78,sensitivity near_equal_observed,1
+motion,5,7,9,9,sensitivity near_equal_observed,1
+motion,5,8,9,9,sensitivity near_equal_observed,1
+motion,5,9,0,0,sensitivity near_equal_observed,1
+motion,5,10,0,0,sensitivity near_equal_observed,1
+motion,6,3,2903,2903,sensitivity observed_speeds,1
+motion,6,4,1713,1713,sensitivity observed_speeds,1
+motion,6,5,1256,1256,sensitivity observed_speeds,1
+motion,6,6,1692,1692,sensitivity observed_speeds,1
+motion,6,7,457,457,sensitivity observed_speeds,1
+motion,6,8,435,435,sensitivity observed_speeds,1
+motion,6,9,22,22,sensitivity observed_speeds,1
+motion,6,10,1,1,sensitivity observed_speeds,1
+motion,7,3,2903,2903,sensitivity equal_slew25,1
+motion,7,4,2800,2800,sensitivity equal_slew25,1
+motion,7,5,2106,2106,sensitivity equal_slew25,1
+motion,7,6,2779,2779,sensitivity equal_slew25,1
+motion,7,7,694,694,sensitivity equal_slew25,1
+motion,7,8,673,673,sensitivity equal_slew25,1
+motion,7,9,21,21,sensitivity equal_slew25,1
+motion,7,10,0,0,sensitivity equal_slew25,1
+motion,8,3,2903,2903,sensitivity observed_slew25,1
+motion,8,4,1589,1589,sensitivity observed_slew25,1
+motion,8,5,1192,1192,sensitivity observed_slew25,1
+motion,8,6,1574,1574,sensitivity observed_slew25,1
+motion,8,7,397,397,sensitivity observed_slew25,1
+motion,8,8,380,380,sensitivity observed_slew25,1
+motion,8,9,17,17,sensitivity observed_slew25,1
+motion,8,10,2,2,sensitivity observed_slew25,1
+motion,9,3,2866,2866,sensitivity secant_observed,1
+motion,9,4,1797,1797,sensitivity secant_observed,1
+motion,9,5,1310,1310,sensitivity secant_observed,1
+motion,9,6,1764,1764,sensitivity secant_observed,1
+motion,9,7,487,487,sensitivity secant_observed,1
+motion,9,8,453,453,sensitivity secant_observed,1
+motion,9,9,34,34,sensitivity secant_observed,1
+motion,9,10,1,1,sensitivity secant_observed,1
+motion,10,3,141,141,sensitivity near_equal_observed,1
+motion,10,4,97,97,sensitivity near_equal_observed,1
+motion,10,5,77,77,sensitivity near_equal_observed,1
+motion,10,6,97,97,sensitivity near_equal_observed,1
+motion,10,7,20,20,sensitivity near_equal_observed,1
+motion,10,8,20,20,sensitivity near_equal_observed,1
+motion,10,9,0,0,sensitivity near_equal_observed,1
+motion,10,10,0,0,sensitivity near_equal_observed,1
+motion,11,3,296,296,sensitivity observed_speeds,1
+motion,11,4,221,221,sensitivity observed_speeds,1
+motion,11,5,143,143,sensitivity observed_speeds,1
+motion,11,6,216,216,sensitivity observed_speeds,1
+motion,11,7,78,78,sensitivity observed_speeds,1
+motion,11,8,72,72,sensitivity observed_speeds,1
+motion,11,9,6,6,sensitivity observed_speeds,1
+motion,11,10,1,1,sensitivity observed_speeds,1
+motion,12,3,296,296,sensitivity equal_slew25,1
+motion,12,4,279,279,sensitivity equal_slew25,1
+motion,12,5,198,198,sensitivity equal_slew25,1
+motion,12,6,275,275,sensitivity equal_slew25,1
+motion,12,7,81,81,sensitivity equal_slew25,1
+motion,12,8,77,77,sensitivity equal_slew25,1
+motion,12,9,4,4,sensitivity equal_slew25,1
+motion,12,10,0,0,sensitivity equal_slew25,1
+motion,13,3,296,296,sensitivity observed_slew25,1
+motion,13,4,213,213,sensitivity observed_slew25,1
+motion,13,5,140,140,sensitivity observed_slew25,1
+motion,13,6,210,210,sensitivity observed_slew25,1
+motion,13,7,73,73,sensitivity observed_slew25,1
+motion,13,8,69,69,sensitivity observed_slew25,1
+motion,13,9,4,4,sensitivity observed_slew25,1
+motion,13,10,1,1,sensitivity observed_slew25,1
+motion,14,3,296,296,sensitivity secant_observed,1
+motion,14,4,219,219,sensitivity secant_observed,1
+motion,14,5,141,141,sensitivity secant_observed,1
+motion,14,6,216,216,sensitivity secant_observed,1
+motion,14,7,78,78,sensitivity secant_observed,1
+motion,14,8,74,74,sensitivity secant_observed,1
+motion,14,9,4,4,sensitivity secant_observed,1
+motion,14,10,1,1,sensitivity secant_observed,1
+motion,15,3,18,18,sensitivity near_equal_observed,1
+motion,15,4,16,16,sensitivity near_equal_observed,1
+motion,15,5,10,10,sensitivity near_equal_observed,1
+motion,15,6,15,15,sensitivity near_equal_observed,1
+motion,15,7,6,6,sensitivity near_equal_observed,1
+motion,15,8,5,5,sensitivity near_equal_observed,1
+motion,15,9,1,1,sensitivity near_equal_observed,1
+motion,15,10,0,0,sensitivity near_equal_observed,1
+motion,16,3,44,44,sensitivity observed_speeds,1
+motion,16,4,40,40,sensitivity observed_speeds,1
+motion,16,5,4,4,sensitivity observed_speeds,1
+motion,16,6,37,37,sensitivity observed_speeds,1
+motion,16,7,36,36,sensitivity observed_speeds,1
+motion,16,8,33,33,sensitivity observed_speeds,1
+motion,16,9,3,3,sensitivity observed_speeds,1
+motion,16,10,0,0,sensitivity observed_speeds,1
+motion,17,3,44,44,sensitivity equal_slew25,1
+motion,17,4,43,43,sensitivity equal_slew25,1
+motion,17,5,8,8,sensitivity equal_slew25,1
+motion,17,6,43,43,sensitivity equal_slew25,1
+motion,17,7,35,35,sensitivity equal_slew25,1
+motion,17,8,35,35,sensitivity equal_slew25,1
+motion,17,9,0,0,sensitivity equal_slew25,1
+motion,17,10,0,0,sensitivity equal_slew25,1
+motion,18,3,44,44,sensitivity observed_slew25,1
+motion,18,4,39,39,sensitivity observed_slew25,1
+motion,18,5,4,4,sensitivity observed_slew25,1
+motion,18,6,36,36,sensitivity observed_slew25,1
+motion,18,7,35,35,sensitivity observed_slew25,1
+motion,18,8,32,32,sensitivity observed_slew25,1
+motion,18,9,3,3,sensitivity observed_slew25,1
+motion,18,10,0,0,sensitivity observed_slew25,1
+motion,19,3,44,44,sensitivity secant_observed,1
+motion,19,4,40,40,sensitivity secant_observed,1
+motion,19,5,4,4,sensitivity secant_observed,1
+motion,19,6,37,37,sensitivity secant_observed,1
+motion,19,7,36,36,sensitivity secant_observed,1
+motion,19,8,33,33,sensitivity secant_observed,1
+motion,19,9,3,3,sensitivity secant_observed,1
+motion,19,10,0,0,sensitivity secant_observed,1
+motion,20,3,0,0,sensitivity near_equal_observed,1
+motion,20,4,0,0,sensitivity near_equal_observed,1
+motion,20,5,0,0,sensitivity near_equal_observed,1
+motion,20,6,0,0,sensitivity near_equal_observed,1
+motion,20,7,0,0,sensitivity near_equal_observed,1
+motion,20,8,0,0,sensitivity near_equal_observed,1
+motion,20,9,0,0,sensitivity near_equal_observed,1
+motion,20,10,0,0,sensitivity near_equal_observed,1
+motion,21,3,1703,1703,sensitivity observed_speeds,1
+motion,21,4,949,949,sensitivity observed_speeds,1
+motion,21,5,683,683,sensitivity observed_speeds,1
+motion,21,6,935,935,sensitivity observed_speeds,1
+motion,21,7,266,266,sensitivity observed_speeds,1
+motion,21,8,248,248,sensitivity observed_speeds,1
+motion,21,9,18,18,sensitivity observed_speeds,1
+motion,21,10,4,4,sensitivity observed_speeds,1
+motion,22,3,1703,1703,sensitivity equal_slew25,1
+motion,22,4,1502,1502,sensitivity equal_slew25,1
+motion,22,5,1214,1214,sensitivity equal_slew25,1
+motion,22,6,1488,1488,sensitivity equal_slew25,1
+motion,22,7,288,288,sensitivity equal_slew25,1
+motion,22,8,273,273,sensitivity equal_slew25,1
+motion,22,9,15,15,sensitivity equal_slew25,1
+motion,22,10,1,1,sensitivity equal_slew25,1
+motion,23,3,1703,1703,sensitivity observed_slew25,1
+motion,23,4,879,879,sensitivity observed_slew25,1
+motion,23,5,645,645,sensitivity observed_slew25,1
+motion,23,6,859,859,sensitivity observed_slew25,1
+motion,23,7,234,234,sensitivity observed_slew25,1
+motion,23,8,212,212,sensitivity observed_slew25,1
+motion,23,9,22,22,sensitivity observed_slew25,1
+motion,23,10,2,2,sensitivity observed_slew25,1
+motion,24,3,1696,1696,sensitivity secant_observed,1
+motion,24,4,972,972,sensitivity secant_observed,1
+motion,24,5,691,691,sensitivity secant_observed,1
+motion,24,6,951,951,sensitivity secant_observed,1
+motion,24,7,281,281,sensitivity secant_observed,1
+motion,24,8,259,259,sensitivity secant_observed,1
+motion,24,9,22,22,sensitivity secant_observed,1
+motion,24,10,1,1,sensitivity secant_observed,1
+motion,25,3,258,258,sensitivity near_equal_observed,1
+motion,25,4,153,153,sensitivity near_equal_observed,1
+motion,25,5,127,127,sensitivity near_equal_observed,1
+motion,25,6,152,152,sensitivity near_equal_observed,1
+motion,25,7,26,26,sensitivity near_equal_observed,1
+motion,25,8,25,25,sensitivity near_equal_observed,1
+motion,25,9,1,1,sensitivity near_equal_observed,1
+motion,25,10,0,0,sensitivity near_equal_observed,1
+motion,26,3,672,672,sensitivity observed_speeds,1
+motion,26,4,440,440,sensitivity observed_speeds,1
+motion,26,5,383,383,sensitivity observed_speeds,1
+motion,26,6,435,435,sensitivity observed_speeds,1
+motion,26,7,57,57,sensitivity observed_speeds,1
+motion,26,8,52,52,sensitivity observed_speeds,1
+motion,26,9,5,5,sensitivity observed_speeds,1
+motion,26,10,0,0,sensitivity observed_speeds,1
+motion,27,3,672,672,sensitivity equal_slew25,1
+motion,27,4,598,598,sensitivity equal_slew25,1
+motion,27,5,535,535,sensitivity equal_slew25,1
+motion,27,6,598,598,sensitivity equal_slew25,1
+motion,27,7,63,63,sensitivity equal_slew25,1
+motion,27,8,63,63,sensitivity equal_slew25,1
+motion,27,9,0,0,sensitivity equal_slew25,1
+motion,27,10,0,0,sensitivity equal_slew25,1
+motion,28,3,672,672,sensitivity observed_slew25,1
+motion,28,4,406,406,sensitivity observed_slew25,1
+motion,28,5,365,365,sensitivity observed_slew25,1
+motion,28,6,403,403,sensitivity observed_slew25,1
+motion,28,7,41,41,sensitivity observed_slew25,1
+motion,28,8,38,38,sensitivity observed_slew25,1
+motion,28,9,3,3,sensitivity observed_slew25,1
+motion,28,10,0,0,sensitivity observed_slew25,1
+motion,29,3,667,667,sensitivity secant_observed,1
+motion,29,4,446,446,sensitivity secant_observed,1
+motion,29,5,387,387,sensitivity secant_observed,1
+motion,29,6,442,442,sensitivity secant_observed,1
+motion,29,7,59,59,sensitivity secant_observed,1
+motion,29,8,55,55,sensitivity secant_observed,1
+motion,29,9,4,4,sensitivity secant_observed,1
+motion,29,10,0,0,sensitivity secant_observed,1
+motion,30,3,91,91,sensitivity near_equal_observed,1
+motion,30,4,72,72,sensitivity near_equal_observed,1
+motion,30,5,68,68,sensitivity near_equal_observed,1
+motion,30,6,72,72,sensitivity near_equal_observed,1
+motion,30,7,4,4,sensitivity near_equal_observed,1
+motion,30,8,4,4,sensitivity near_equal_observed,1
+motion,30,9,0,0,sensitivity near_equal_observed,1
+motion,30,10,0,0,sensitivity near_equal_observed,1
+motion,31,3,2177,2177,sensitivity observed_speeds,1
+motion,31,4,1157,1157,sensitivity observed_speeds,1
+motion,31,5,877,877,sensitivity observed_speeds,1
+motion,31,6,1140,1140,sensitivity observed_speeds,1
+motion,31,7,280,280,sensitivity observed_speeds,1
+motion,31,8,259,259,sensitivity observed_speeds,1
+motion,31,9,21,21,sensitivity observed_speeds,1
+motion,31,10,4,4,sensitivity observed_speeds,1
+motion,32,3,2177,2177,sensitivity equal_slew25,1
+motion,32,4,1572,1572,sensitivity equal_slew25,1
+motion,32,5,1048,1048,sensitivity equal_slew25,1
+motion,32,6,1551,1551,sensitivity equal_slew25,1
+motion,32,7,524,524,sensitivity equal_slew25,1
+motion,32,8,498,498,sensitivity equal_slew25,1
+motion,32,9,26,26,sensitivity equal_slew25,1
+motion,32,10,5,5,sensitivity equal_slew25,1
+motion,33,3,2177,2177,sensitivity observed_slew25,1
+motion,33,4,1078,1078,sensitivity observed_slew25,1
+motion,33,5,836,836,sensitivity observed_slew25,1
+motion,33,6,1060,1060,sensitivity observed_slew25,1
+motion,33,7,242,242,sensitivity observed_slew25,1
+motion,33,8,222,222,sensitivity observed_slew25,1
+motion,33,9,20,20,sensitivity observed_slew25,1
+motion,33,10,2,2,sensitivity observed_slew25,1
+motion,34,3,2175,2175,sensitivity secant_observed,1
+motion,34,4,1206,1206,sensitivity secant_observed,1
+motion,34,5,909,909,sensitivity secant_observed,1
+motion,34,6,1180,1180,sensitivity secant_observed,1
+motion,34,7,297,297,sensitivity secant_observed,1
+motion,34,8,269,269,sensitivity secant_observed,1
+motion,34,9,28,28,sensitivity secant_observed,1
+motion,34,10,2,2,sensitivity secant_observed,1
+motion,35,3,150,150,sensitivity near_equal_observed,1
+motion,35,4,98,98,sensitivity near_equal_observed,1
+motion,35,5,69,69,sensitivity near_equal_observed,1
+motion,35,6,97,97,sensitivity near_equal_observed,1
+motion,35,7,29,29,sensitivity near_equal_observed,1
+motion,35,8,28,28,sensitivity near_equal_observed,1
+motion,35,9,1,1,sensitivity near_equal_observed,1
+motion,35,10,0,0,sensitivity near_equal_observed,1
+orders,1,2,120,120,ordercheck and extra,1
+orders,1,3,58,58,ordercheck and extra,1
+orders,1,4,285,285,ordercheck and extra,1
+orders,1,5,501,501,ordercheck and extra,1
+orders,1,6,1651,1651,ordercheck and extra,1
+orders,1,7,17,17,ordercheck and extra,1
+orders,1,8,16,16,ordercheck and extra,1
+orders,2,2,30,30,ordercheck and extra,1
+orders,2,3,313,313,ordercheck and extra,1
+orders,2,4,457,457,ordercheck and extra,1
+orders,2,5,766,766,ordercheck and extra,1
+orders,2,6,1831,1831,ordercheck and extra,1
+orders,2,7,12,12,ordercheck and extra,1
+orders,2,8,18,18,ordercheck and extra,1
+orders,3,2,12,12,ordercheck and extra,1
+orders,3,3,52,52,ordercheck and extra,1
+orders,3,4,33,33,ordercheck and extra,1
+orders,3,5,53,53,ordercheck and extra,1
+orders,3,6,154,154,ordercheck and extra,1
+orders,3,7,3,3,ordercheck and extra,1
+orders,3,8,5,5,ordercheck and extra,1
+orders,4,2,1,1,ordercheck and extra,1
+orders,4,3,30,30,ordercheck and extra,1
+orders,4,4,5,5,ordercheck and extra,1
+orders,4,5,6,6,ordercheck and extra,1
+orders,4,6,4,4,ordercheck and extra,1
+orders,4,7,1,1,ordercheck and extra,1
+orders,4,8,1,1,ordercheck and extra,1
+orders,5,2,104,104,ordercheck and extra,1
+orders,5,3,113,113,ordercheck and extra,1
+orders,5,4,250,250,ordercheck and extra,1
+orders,5,5,417,417,ordercheck and extra,1
+orders,5,6,1166,1166,ordercheck and extra,1
+orders,5,7,15,15,ordercheck and extra,1
+orders,5,8,18,18,ordercheck and extra,1
+orders,6,2,50,50,ordercheck and extra,1
+orders,6,3,14,14,ordercheck and extra,1
+orders,6,4,65,65,ordercheck and extra,1
+orders,6,5,149,149,ordercheck and extra,1
+orders,6,6,467,467,ordercheck and extra,1
+orders,6,7,23,23,ordercheck and extra,1
+orders,6,8,23,23,ordercheck and extra,1
+orders,7,2,386,386,ordercheck and extra,1
+orders,7,3,245,245,ordercheck and extra,1
+orders,7,4,472,472,ordercheck and extra,1
+orders,7,5,769,769,ordercheck and extra,1
+orders,7,6,835,835,ordercheck and extra,1
+orders,7,7,154,154,ordercheck and extra,1
+orders,7,8,160,160,ordercheck and extra,1
+pair,1,2,4,4,paired_check size,1
+pair,1,4,-0.08836,-0.0883570514644,paired_check differences,1
+pair,1,5,-0.09647,-0.09647,paired_check differences,1
+pair,1,6,0.00512,0.0051225188039181,paired_check differences,1
+pair,1,7,-1.58,-1.583781113579239029612772442743245040328,paired_check differences,1
+pair,2,2,4,4,paired_check size,1
+pair,2,4,-0.32901,-0.3290062804604,paired_check differences,1
+pair,2,5,-0.33890,-0.3389,paired_check differences,1
+pair,2,6,0.00594,0.0059443637697657,paired_check differences,1
+pair,2,7,-1.66,-1.664386622824391143499576716672228628551,paired_check differences,1
+pair,3,2,4,4,paired_check size,1
+pair,3,4,-0.03006,-0.0300609036074,paired_check differences,1
+pair,3,5,-0.03864,-0.038645,paired_check differences,1
+pair,3,6,0.00477,0.0047655242493331,paired_check differences,1
+pair,3,7,-1.80,-1.801291094846759206220239822434704416326,paired_check differences,1
+pair,4,2,4,4,paired_check size,1
+pair,4,4,-0.19429,-0.1942856013136,paired_check differences,1
+pair,4,5,-0.20084,-0.200835,paired_check differences,1
+pair,4,6,0.00556,0.0055586604508105,paired_check differences,1
+pair,4,7,-1.18,-1.178233271191270899394381057407608725763,paired_check differences,1
+pair,5,2,8,8,paired_check size,1
+pair,5,4,0.22606,0.226059802921,paired_check differences,1
+pair,5,5,0.21870,0.2187,paired_check differences,1
+pair,5,6,0.00703,0.0070260549654299,paired_check differences,1
+pair,5,7,-1.05,-1.047501472335788810192270448669674324718,paired_check differences,1
+pair,6,2,8,8,paired_check size,1
+pair,6,4,0.03650,0.036504239387,paired_check differences,1
+pair,6,5,0.01784,0.01784,paired_check differences,1
+pair,6,6,0.00924,0.0092418767430338,paired_check differences,1
+pair,6,7,-2.02,-2.019529139583953431554877248811783374050,paired_check differences,1
+pair,7,2,8,8,paired_check size,1
+pair,7,4,0.33288,0.332875362544,paired_check differences,1
+pair,7,5,0.32683,0.32683,paired_check differences,1
+pair,7,6,0.00707,0.0070678858600399,paired_check differences,1
+pair,7,7,-0.86,-0.8553282641672247381566696286387891501430,paired_check differences,1
+pair,8,2,8,8,paired_check size,1
+pair,8,4,0.19010,0.190096835577,paired_check differences,1
+pair,8,5,0.17159,0.17159,paired_check differences,1
+pair,8,6,0.00911,0.009109445607143,paired_check differences,1
+pair,8,7,-2.03,-2.031609427744781071816162863305001642187,paired_check differences,1
+quality,1,3,2181,2181,robust point_plus_lane,1
+quality,1,4,2018,2018,robust point_plus_lane,1
+quality,1,5,1718,1718,robust point_plus_lane,1
+quality,1,6,2019,2019,robust point_plus_lane,1
+quality,1,7,2010,2010,robust point_plus_lane,1
+quality,1,8,300,300,robust point_plus_lane,1
+quality,1,9,291,291,robust point_plus_lane,1
+quality,2,3,422,422,robust lane_unique,1
+quality,2,4,389,389,robust lane_unique,1
+quality,2,5,321,321,robust lane_unique,1
+quality,2,6,388,388,robust lane_unique,1
+quality,2,7,387,387,robust lane_unique,1
+quality,2,8,68,68,robust lane_unique,1
+quality,2,9,66,66,robust lane_unique,1
+quality,3,3,2903,2903,robust point_plus_lane,1
+quality,3,4,2837,2837,robust point_plus_lane,1
+quality,3,5,2103,2103,robust point_plus_lane,1
+quality,3,6,2831,2831,robust point_plus_lane,1
+quality,3,7,2818,2818,robust point_plus_lane,1
+quality,3,8,734,734,robust point_plus_lane,1
+quality,3,9,715,715,robust point_plus_lane,1
+quality,4,3,482,482,robust lane_unique,1
+quality,4,4,467,467,robust lane_unique,1
+quality,4,5,345,345,robust lane_unique,1
+quality,4,6,467,467,robust lane_unique,1
+quality,4,7,464,464,robust lane_unique,1
+quality,4,8,122,122,robust lane_unique,1
+quality,4,9,119,119,robust lane_unique,1
+quality,5,3,269,269,robust point_plus_lane,1
+quality,5,4,254,254,robust point_plus_lane,1
+quality,5,5,190,190,robust point_plus_lane,1
+quality,5,6,253,253,robust point_plus_lane,1
+quality,5,7,252,252,robust point_plus_lane,1
+quality,5,8,64,64,robust point_plus_lane,1
+quality,5,9,62,62,robust point_plus_lane,1
+quality,6,3,296,296,robust same_ids_chord,1
+quality,6,4,281,281,robust same_ids_chord,1
+quality,6,5,199,199,robust same_ids_chord,1
+quality,6,6,279,279,robust same_ids_chord,1
+quality,6,7,278,278,robust same_ids_chord,1
+quality,6,8,82,82,robust same_ids_chord,1
+quality,6,9,79,79,robust same_ids_chord,1
+quality,7,3,497,497,robust chord,1
+quality,7,4,471,471,robust chord,1
+quality,7,5,282,282,robust chord,1
+quality,7,6,467,467,robust chord,1
+quality,7,7,465,465,robust chord,1
+quality,7,8,189,189,robust chord,1
+quality,7,9,183,183,robust chord,1
+quality,8,3,23,23,robust lane_unique,1
+quality,8,4,23,23,robust lane_unique,1
+quality,8,5,15,15,robust lane_unique,1
+quality,8,6,23,23,robust lane_unique,1
+quality,8,7,23,23,robust lane_unique,1
+quality,8,8,8,8,robust lane_unique,1
+quality,8,9,8,8,robust lane_unique,1
+quality,9,3,44,44,robust point_plus_lane,1
+quality,9,4,43,43,robust point_plus_lane,1
+quality,9,5,8,8,robust point_plus_lane,1
+quality,9,6,43,43,robust point_plus_lane,1
+quality,9,7,43,43,robust point_plus_lane,1
+quality,9,8,35,35,robust point_plus_lane,1
+quality,9,9,35,35,robust point_plus_lane,1
+quality,10,3,44,44,robust same_ids_chord,1
+quality,10,4,43,43,robust same_ids_chord,1
+quality,10,5,8,8,robust same_ids_chord,1
+quality,10,6,43,43,robust same_ids_chord,1
+quality,10,7,43,43,robust same_ids_chord,1
+quality,10,8,35,35,robust same_ids_chord,1
+quality,10,9,35,35,robust same_ids_chord,1
+quality,11,3,44,44,robust chord,1
+quality,11,4,43,43,robust chord,1
+quality,11,5,8,8,robust chord,1
+quality,11,6,43,43,robust chord,1
+quality,11,7,43,43,robust chord,1
+quality,11,8,35,35,robust chord,1
+quality,11,9,35,35,robust chord,1
+quality,12,3,20,20,robust lane_unique,1
+quality,12,4,19,19,robust lane_unique,1
+quality,12,5,4,4,robust lane_unique,1
+quality,12,6,19,19,robust lane_unique,1
+quality,12,7,19,19,robust lane_unique,1
+quality,12,8,15,15,robust lane_unique,1
+quality,12,9,15,15,robust lane_unique,1
+quality,13,3,1703,1703,robust point_plus_lane,1
+quality,13,4,1553,1553,robust point_plus_lane,1
+quality,13,5,1236,1236,robust point_plus_lane,1
+quality,13,6,1550,1550,robust point_plus_lane,1
+quality,13,7,1540,1540,robust point_plus_lane,1
+quality,13,8,317,317,robust point_plus_lane,1
+quality,13,9,304,304,robust point_plus_lane,1
+quality,14,3,1703,1703,robust same_ids_chord,1
+quality,14,4,1564,1564,robust same_ids_chord,1
+quality,14,5,1245,1245,robust same_ids_chord,1
+quality,14,6,1559,1559,robust same_ids_chord,1
+quality,14,7,1547,1547,robust same_ids_chord,1
+quality,14,8,319,319,robust same_ids_chord,1
+quality,14,9,302,302,robust same_ids_chord,1
+quality,15,3,1963,1963,robust chord,1
+quality,15,4,1778,1778,robust chord,1
+quality,15,5,1406,1406,robust chord,1
+quality,15,6,1773,1773,robust chord,1
+quality,15,7,1760,1760,robust chord,1
+quality,15,8,372,372,robust chord,1
+quality,15,9,354,354,robust chord,1
+quality,16,3,489,489,robust lane_unique,1
+quality,16,4,434,434,robust lane_unique,1
+quality,16,5,330,330,robust lane_unique,1
+quality,16,6,433,433,robust lane_unique,1
+quality,16,7,429,429,robust lane_unique,1
+quality,16,8,104,104,robust lane_unique,1
+quality,16,9,99,99,robust lane_unique,1
+quality,17,3,672,672,robust point_plus_lane,1
+quality,17,4,614,614,robust point_plus_lane,1
+quality,17,5,543,543,robust point_plus_lane,1
+quality,17,6,614,614,robust point_plus_lane,1
+quality,17,7,614,614,robust point_plus_lane,1
+quality,17,8,71,71,robust point_plus_lane,1
+quality,17,9,71,71,robust point_plus_lane,1
+quality,18,3,672,672,robust same_ids_chord,1
+quality,18,4,615,615,robust same_ids_chord,1
+quality,18,5,545,545,robust same_ids_chord,1
+quality,18,6,615,615,robust same_ids_chord,1
+quality,18,7,615,615,robust same_ids_chord,1
+quality,18,8,70,70,robust same_ids_chord,1
+quality,18,9,70,70,robust same_ids_chord,1
+quality,19,3,693,693,robust chord,1
+quality,19,4,634,634,robust chord,1
+quality,19,5,562,562,robust chord,1
+quality,19,6,634,634,robust chord,1
+quality,19,7,634,634,robust chord,1
+quality,19,8,72,72,robust chord,1
+quality,19,9,72,72,robust chord,1
+quality,20,3,105,105,robust lane_unique,1
+quality,20,4,96,96,robust lane_unique,1
+quality,20,5,87,87,robust lane_unique,1
+quality,20,6,96,96,robust lane_unique,1
+quality,20,7,96,96,robust lane_unique,1
+quality,20,8,9,9,robust lane_unique,1
+quality,20,9,9,9,robust lane_unique,1
+quality,21,3,2177,2177,robust point_plus_lane,1
+quality,21,4,1667,1667,robust point_plus_lane,1
+quality,21,5,1074,1074,robust point_plus_lane,1
+quality,21,6,1661,1661,robust point_plus_lane,1
+quality,21,7,1628,1628,robust point_plus_lane,1
+quality,21,8,593,593,robust point_plus_lane,1
+quality,21,9,551,551,robust point_plus_lane,1
+quality,22,3,2177,2177,robust same_ids_chord,1
+quality,22,4,1680,1680,robust same_ids_chord,1
+quality,22,5,1081,1081,robust same_ids_chord,1
+quality,22,6,1676,1676,robust same_ids_chord,1
+quality,22,7,1647,1647,robust same_ids_chord,1
+quality,22,8,599,599,robust same_ids_chord,1
+quality,22,9,562,562,robust same_ids_chord,1
+quality,23,3,2202,2202,robust chord,1
+quality,23,4,1678,1678,robust chord,1
+quality,23,5,1076,1076,robust chord,1
+quality,23,6,1673,1673,robust chord,1
+quality,23,7,1644,1644,robust chord,1
+quality,23,8,602,602,robust chord,1
+quality,23,9,564,564,robust chord,1
+quality,24,3,568,568,robust lane_unique,1
+quality,24,4,436,436,robust lane_unique,1
+quality,24,5,285,285,robust lane_unique,1
+quality,24,6,435,435,robust lane_unique,1
+quality,24,7,429,429,robust lane_unique,1
+quality,24,8,151,151,robust lane_unique,1
+quality,24,9,144,144,robust lane_unique,1
+ratios,1,2,2181,2181,robust paired counts,1
+ratios,1,3,291/300,291/300,robust paired counts,1
+ratios,1,4,312/326,312/326,robust paired counts,1
+ratios,1,5,290/306,290/306,robust paired counts,1
+ratios,1,6,341/360,341/360,robust paired counts,1
+ratios,1,7,222/229,222/229,robust paired counts,1
+ratios,2,2,2903,2903,robust paired counts,1
+ratios,2,3,715/734,715/734,robust paired counts,1
+ratios,2,4,821/855,821/855,robust paired counts,1
+ratios,2,5,719/748,719/748,robust paired counts,1
+ratios,2,6,856/886,856/886,robust paired counts,1
+ratios,2,7,583/592,583/592,robust paired counts,1
+ratios,3,2,269,269,robust paired counts,1
+ratios,3,3,62/64,62/64,robust paired counts,1
+ratios,3,4,66/67,66/67,robust paired counts,1
+ratios,3,5,49/50,49/50,robust paired counts,1
+ratios,3,6,70/75,70/75,robust paired counts,1
+ratios,3,7,58/59,58/59,robust paired counts,1
+ratios,4,2,44,44,robust paired counts,1
+ratios,4,3,35/35,35/35,robust paired counts,1
+ratios,4,4,30/30,30/30,robust paired counts,1
+ratios,4,5,16/20,16/20,robust paired counts,1
+ratios,4,6,36/36,36/36,robust paired counts,1
+ratios,4,7,35/35,35/35,robust paired counts,1
+ratios,5,2,1703,1703,robust paired counts,1
+ratios,5,3,304/317,304/317,robust paired counts,1
+ratios,5,4,288/301,288/301,robust paired counts,1
+ratios,5,5,232/255,232/255,robust paired counts,1
+ratios,5,6,330/354,330/354,robust paired counts,1
+ratios,5,7,256/268,256/268,robust paired counts,1
+ratios,6,2,672,672,robust paired counts,1
+ratios,6,3,71/71,71/71,robust paired counts,1
+ratios,6,4,91/92,91/92,robust paired counts,1
+ratios,6,5,65/73,65/73,robust paired counts,1
+ratios,6,6,83/85,83/85,robust paired counts,1
+ratios,6,7,57/59,57/59,robust paired counts,1
+ratios,7,2,2177,2177,robust paired counts,1
+ratios,7,3,551/593,551/593,robust paired counts,1
+ratios,7,4,524/565,524/565,robust paired counts,1
+ratios,7,5,449/485,449/485,robust paired counts,1
+ratios,7,6,567/608,567/608,robust paired counts,1
+ratios,7,7,524/557,524/557,robust paired counts,1
+recording,1,2,794,794,runs 1113433134900,1
+recording,1,3,742,742,runs 1113433134900,1
+recording,1,4,616,616,runs 1113433134900,1
+recording,1,5,743,743,runs 1113433134900,1
+recording,1,6,741,741,runs 1113433134900,1
+recording,1,7,126,126,runs 1113433134900,1
+recording,1,8,125,125,runs 1113433134900,1
+recording,1,9,741,741,runs 1113433134900,1
+recording,1,10,742,742,runs 1113433134900,1
+recording,2,2,684,684,runs 1113436766900,1
+recording,2,3,632,632,runs 1113436766900,1
+recording,2,4,541,541,runs 1113436766900,1
+recording,2,5,632,632,runs 1113436766900,1
+recording,2,6,627,627,runs 1113436766900,1
+recording,2,7,91,91,runs 1113436766900,1
+recording,2,8,86,86,runs 1113436766900,1
+recording,2,9,627,627,runs 1113436766900,1
+recording,2,10,628,628,runs 1113436766900,1
+recording,3,2,703,703,runs 1113437564900,1
+recording,3,3,644,644,runs 1113437564900,1
+recording,3,4,561,561,runs 1113437564900,1
+recording,3,5,644,644,runs 1113437564900,1
+recording,3,6,642,642,runs 1113437564900,1
+recording,3,7,83,83,runs 1113437564900,1
+recording,3,8,80,80,runs 1113437564900,1
+recording,3,9,641,641,runs 1113437564900,1
+recording,3,10,642,642,runs 1113437564900,1
+recording,4,2,860,860,runs 1118846978900,1
+recording,4,3,848,848,runs 1118846978900,1
+recording,4,4,565,565,runs 1118846978900,1
+recording,4,5,848,848,runs 1118846978900,1
+recording,4,6,845,845,runs 1118846978900,1
+recording,4,7,283,283,runs 1118846978900,1
+recording,4,8,280,280,runs 1118846978900,1
+recording,4,9,846,846,runs 1118846978900,1
+recording,4,10,846,846,runs 1118846978900,1
+recording,5,2,985,985,runs 1118847842000,1
+recording,5,3,972,972,runs 1118847842000,1
+recording,5,4,733,733,runs 1118847842000,1
+recording,5,5,971,971,runs 1118847842000,1
+recording,5,6,969,969,runs 1118847842000,1
+recording,5,7,239,239,runs 1118847842000,1
+recording,5,8,236,236,runs 1118847842000,1
+recording,5,9,971,971,runs 1118847842000,1
+recording,5,10,968,968,runs 1118847842000,1
+recording,6,2,1058,1058,runs 1118848757000,1
+recording,6,3,1017,1017,runs 1118848757000,1
+recording,6,4,805,805,runs 1118848757000,1
+recording,6,5,1012,1012,runs 1118848757000,1
+recording,6,6,1004,1004,runs 1118848757000,1
+recording,6,7,212,212,runs 1118848757000,1
+recording,6,8,199,199,runs 1118848757000,1
+recording,6,9,1013,1013,runs 1118848757000,1
+recording,6,10,1007,1007,runs 1118848757000,1
+restricted,1,2,8,8,restricted prefixes,1
+restricted,1,3,2181,2181,restricted prefixes,1
+restricted,1,4,7.133,7.1334250343879,restricted prefixes,1
+restricted,1,5,7.162,7.16239629047401,restricted prefixes,1
+restricted,1,6,7.690,7.69005043558001,restricted prefixes,1
+restricted,1,7,7.692,7.69234296194406,restricted prefixes,1
+restricted,1,8,7.673,7.67308574048602,restricted prefixes,1
+restricted,1,9,7.671,7.67079321412196,restricted prefixes,1
+restricted,1,10,7.675,7.67491976157726,restricted prefixes,1
+restricted,1,11,316,316,restricted prefixes,1
+restricted,1,12,318,318,restricted prefixes,1
+restricted,2,2,8,8,restricted prefixes,1
+restricted,2,3,2903,2903,restricted prefixes,1
+restricted,2,4,6.929,6.92903892524974,restricted prefixes,1
+restricted,2,5,6.935,6.93539031871791,restricted prefixes,1
+restricted,2,6,7.895,7.89493627282122,restricted prefixes,1
+restricted,2,7,7.885,7.88494660695832,restricted prefixes,1
+restricted,2,8,7.867,7.86703410265243,restricted prefixes,1
+restricted,2,9,7.884,7.88356872201171,restricted prefixes,1
+restricted,2,10,7.874,7.87357905614881,restricted prefixes,1
+restricted,2,11,743,743,restricted prefixes,1
+restricted,2,12,753,753,restricted prefixes,1
+restricted,3,2,8,8,restricted prefixes,1
+restricted,3,3,296,296,restricted prefixes,1
+restricted,3,4,6.591,6.59121621621622,restricted prefixes,1
+restricted,3,5,6.631,6.63081563706564,restricted prefixes,1
+restricted,3,6,7.733,7.73310810810811,restricted prefixes,1
+restricted,3,7,7.699,7.69932432432432,restricted prefixes,1
+restricted,3,8,7.689,7.68918918918919,restricted prefixes,1
+restricted,3,9,7.726,7.72635135135135,restricted prefixes,1
+restricted,3,10,7.726,7.72635135135135,restricted prefixes,1
+restricted,3,11,83,83,restricted prefixes,1
+restricted,3,12,84,84,restricted prefixes,1
+restricted,4,2,8,8,restricted prefixes,1
+restricted,4,3,44,44,restricted prefixes,1
+restricted,4,4,4.000,4,restricted prefixes,1
+restricted,4,5,4.162,4.16185064935065,restricted prefixes,1
+restricted,4,6,7.841,7.84090909090909,restricted prefixes,1
+restricted,4,7,7.841,7.84090909090909,restricted prefixes,1
+restricted,4,8,7.841,7.84090909090909,restricted prefixes,1
+restricted,4,9,7.841,7.84090909090909,restricted prefixes,1
+restricted,4,10,7.841,7.84090909090909,restricted prefixes,1
+restricted,4,11,35,35,restricted prefixes,1
+restricted,4,12,35,35,restricted prefixes,1
+restricted,5,2,8,8,restricted prefixes,1
+restricted,5,3,1703,1703,restricted prefixes,1
+restricted,5,4,6.689,6.68937169700529,restricted prefixes,1
+restricted,5,5,6.897,6.8968867964097,restricted prefixes,1
+restricted,5,6,7.563,7.56253669994128,restricted prefixes,1
+restricted,5,7,7.553,7.55314151497358,restricted prefixes,1
+restricted,5,8,7.524,7.52436876100998,restricted prefixes,1
+restricted,5,9,7.532,7.53200234879624,restricted prefixes,1
+restricted,5,10,7.530,7.5302407516148,restricted prefixes,1
+restricted,5,11,329,329,restricted prefixes,1
+restricted,5,12,331,331,restricted prefixes,1
+restricted,6,2,8,8,restricted prefixes,1
+restricted,6,3,672,672,restricted prefixes,1
+restricted,6,4,7.174,7.17410714285714,restricted prefixes,1
+restricted,6,5,7.152,7.15191149376417,restricted prefixes,1
+restricted,6,6,7.616,7.61607142857143,restricted prefixes,1
+restricted,6,7,7.616,7.61607142857143,restricted prefixes,1
+restricted,6,8,7.609,7.60863095238095,restricted prefixes,1
+restricted,6,9,7.603,7.60267857142857,restricted prefixes,1
+restricted,6,10,7.609,7.60863095238095,restricted prefixes,1
+restricted,6,11,79,79,restricted prefixes,1
+restricted,6,12,78,78,restricted prefixes,1
+restricted,7,2,8,8,restricted prefixes,1
+restricted,7,3,2177,2177,restricted prefixes,1
+restricted,7,4,5.853,5.85254937988057,restricted prefixes,1
+restricted,7,5,5.814,5.81385452894984,restricted prefixes,1
+restricted,7,6,6.929,6.92926045016077,restricted prefixes,1
+restricted,7,7,6.920,6.91961414790997,restricted prefixes,1
+restricted,7,8,6.865,6.86541111621497,restricted prefixes,1
+restricted,7,9,6.893,6.89251263206247,restricted prefixes,1
+restricted,7,10,6.873,6.87276067983464,restricted prefixes,1
+restricted,7,11,648,648,restricted prefixes,1
+restricted,7,12,666,666,restricted prefixes,1
+restricted,8,2,16,16,restricted prefixes,1
+restricted,8,3,687,687,restricted prefixes,1
+restricted,8,4,12.611,12.6113537117904,restricted prefixes,1
+restricted,8,5,12.386,12.3861266213704,restricted prefixes,1
+restricted,8,6,14.945,14.9446870451237,restricted prefixes,1
+restricted,8,7,14.913,14.9126637554585,restricted prefixes,1
+restricted,8,8,14.798,14.7976710334789,restricted prefixes,1
+restricted,8,9,14.844,14.844250363901,restricted prefixes,1
+restricted,8,10,14.818,14.8180494905386,restricted prefixes,1
+restricted,8,11,235,235,restricted prefixes,1
+restricted,8,12,236,236,restricted prefixes,1
+restricted,9,2,16,16,restricted prefixes,1
+restricted,9,3,1058,1058,restricted prefixes,1
+restricted,9,4,11.327,11.3270321361059,restricted prefixes,1
+restricted,9,5,11.158,11.1578248245663,restricted prefixes,1
+restricted,9,6,15.482,15.4820415879017,restricted prefixes,1
+restricted,9,7,15.461,15.461247637051,restricted prefixes,1
+restricted,9,8,15.343,15.3431001890359,restricted prefixes,1
+restricted,9,9,15.400,15.3998109640832,restricted prefixes,1
+restricted,9,10,15.377,15.3771266540643,restricted prefixes,1
+restricted,9,11,596,596,restricted prefixes,1
+restricted,9,12,604,604,restricted prefixes,1
+restricted,10,2,16,16,restricted prefixes,1
+restricted,10,3,76,76,restricted prefixes,1
+restricted,10,4,10.658,10.6578947368421,restricted prefixes,1
+restricted,10,5,11.246,11.2456447426842,restricted prefixes,1
+restricted,10,6,13.855,13.8552631578947,restricted prefixes,1
+restricted,10,7,13.855,13.8552631578947,restricted prefixes,1
+restricted,10,8,13.829,13.8289473684211,restricted prefixes,1
+restricted,10,9,13.855,13.8552631578947,restricted prefixes,1
+restricted,10,10,13.855,13.8552631578947,restricted prefixes,1
+restricted,10,11,33,33,restricted prefixes,1
+restricted,10,12,33,33,restricted prefixes,1
+restricted,11,2,16,16,restricted prefixes,1
+restricted,11,3,1,1,restricted prefixes,1
+restricted,11,4,2.000,2,restricted prefixes,1
+restricted,11,5,4.161,4.16071428571429,restricted prefixes,1
+restricted,11,6,16.000,16,restricted prefixes,1
+restricted,11,7,16.000,16,restricted prefixes,1
+restricted,11,8,16.000,16,restricted prefixes,1
+restricted,11,9,16.000,16,restricted prefixes,1
+restricted,11,10,16.000,16,restricted prefixes,1
+restricted,11,11,1,1,restricted prefixes,1
+restricted,11,12,1,1,restricted prefixes,1
+restricted,12,2,16,16,restricted prefixes,1
+restricted,12,3,324,324,restricted prefixes,1
+restricted,12,4,10.031,10.0308641975309,restricted prefixes,1
+restricted,12,5,12.010,12.009761126505,restricted prefixes,1
+restricted,12,6,13.309,13.3086419753086,restricted prefixes,1
+restricted,12,7,13.309,13.3086419753086,restricted prefixes,1
+restricted,12,8,13.062,13.0617283950617,restricted prefixes,1
+restricted,12,9,13.114,13.1141975308642,restricted prefixes,1
+restricted,12,10,13.080,13.0802469135802,restricted prefixes,1
+restricted,12,11,108,108,restricted prefixes,1
+restricted,12,12,108,108,restricted prefixes,1
+restricted,13,2,16,16,restricted prefixes,1
+restricted,13,3,195,195,restricted prefixes,1
+restricted,13,4,11.826,11.825641025641,restricted prefixes,1
+restricted,13,5,11.841,11.841269523449,restricted prefixes,1
+restricted,13,6,14.067,14.0666666666667,restricted prefixes,1
+restricted,13,7,14.067,14.0666666666667,restricted prefixes,1
+restricted,13,8,13.995,13.9948717948718,restricted prefixes,1
+restricted,13,9,14.062,14.0615384615385,restricted prefixes,1
+restricted,13,10,14.000,14,restricted prefixes,1
+restricted,13,11,56,56,restricted prefixes,1
+restricted,13,12,58,58,restricted prefixes,1
+restricted,14,2,16,16,restricted prefixes,1
+restricted,14,3,602,602,restricted prefixes,1
+restricted,14,4,8.128,8.12790697674419,restricted prefixes,1
+restricted,14,5,7.921,7.92059856566204,restricted prefixes,1
+restricted,14,6,11.455,11.4551495016611,restricted prefixes,1
+restricted,14,7,11.449,11.4485049833887,restricted prefixes,1
+restricted,14,8,11.150,11.1495016611296,restricted prefixes,1
+restricted,14,9,11.289,11.2890365448505,restricted prefixes,1
+restricted,14,10,11.171,11.171096345515,restricted prefixes,1
+restricted,14,11,293,293,restricted prefixes,1
+restricted,14,12,298,298,restricted prefixes,1
+sampling,1,2,300/2181,300/2181,extraction standard and sensitivities,1
+sampling,1,3,273/2163,273/2163,extraction standard and sensitivities,1
+sampling,1,4,279/2191,279/2191,extraction standard and sensitivities,1
+sampling,1,5,285/2181,285/2181,extraction standard and sensitivities,1
+sampling,1,6,---,,extraction standard and sensitivities,1
+sampling,1,7,---,,extraction standard and sensitivities,1
+sampling,1,8,---,,extraction standard and sensitivities,1
+sampling,2,2,734/2903,734/2903,extraction standard and sensitivities,1
+sampling,2,3,750/2924,750/2924,extraction standard and sensitivities,1
+sampling,2,4,766/2933,766/2933,extraction standard and sensitivities,1
+sampling,2,5,763/2903,763/2903,extraction standard and sensitivities,1
+sampling,2,6,---,,extraction standard and sensitivities,1
+sampling,2,7,---,,extraction standard and sensitivities,1
+sampling,2,8,---,,extraction standard and sensitivities,1
+sampling,3,2,82/296,82/296,extraction standard and sensitivities,1
+sampling,3,3,98/298,98/298,extraction standard and sensitivities,1
+sampling,3,4,96/299,96/299,extraction standard and sensitivities,1
+sampling,3,5,67/296,67/296,extraction standard and sensitivities,1
+sampling,3,6,87/296,87/296,extraction standard and sensitivities,1
+sampling,3,7,83/296,83/296,extraction standard and sensitivities,1
+sampling,3,8,57/169,57/169,extraction standard and sensitivities,1
+sampling,4,2,35/44,35/44,extraction standard and sensitivities,1
+sampling,4,3,35/45,35/45,extraction standard and sensitivities,1
+sampling,4,4,29/38,29/38,extraction standard and sensitivities,1
+sampling,4,5,33/44,33/44,extraction standard and sensitivities,1
+sampling,4,6,36/44,36/44,extraction standard and sensitivities,1
+sampling,4,7,35/44,35/44,extraction standard and sensitivities,1
+sampling,4,8,35/44,35/44,extraction standard and sensitivities,1
+sampling,5,2,317/1703,317/1703,extraction standard and sensitivities,1
+sampling,5,3,324/1730,324/1730,extraction standard and sensitivities,1
+sampling,5,4,314/1711,314/1711,extraction standard and sensitivities,1
+sampling,5,5,255/1703,255/1703,extraction standard and sensitivities,1
+sampling,5,6,311/1703,311/1703,extraction standard and sensitivities,1
+sampling,5,7,308/1703,308/1703,extraction standard and sensitivities,1
+sampling,5,8,73/353,73/353,extraction standard and sensitivities,1
+sampling,6,2,71/672,71/672,extraction standard and sensitivities,1
+sampling,6,3,77/683,77/683,extraction standard and sensitivities,1
+sampling,6,4,64/673,64/673,extraction standard and sensitivities,1
+sampling,6,5,70/672,70/672,extraction standard and sensitivities,1
+sampling,6,6,69/672,69/672,extraction standard and sensitivities,1
+sampling,6,7,71/672,71/672,extraction standard and sensitivities,1
+sampling,6,8,35/365,35/365,extraction standard and sensitivities,1
+sampling,7,2,593/2177,593/2177,extraction standard and sensitivities,1
+sampling,7,3,596/2187,596/2187,extraction standard and sensitivities,1
+sampling,7,4,603/2167,603/2167,extraction standard and sensitivities,1
+sampling,7,5,573/2177,573/2177,extraction standard and sensitivities,1
+sampling,7,6,582/2177,582/2177,extraction standard and sensitivities,1
+sampling,7,7,591/2177,591/2177,extraction standard and sensitivities,1
+sampling,7,8,---,,extraction standard and sensitivities,1
+scales,1,2,7.37,7.373112,geometry medians and quartiles,1
+scales,1,3,1.75,1.75002710699,geometry medians and quartiles,1
+scales,1,4,0.076,0.0755904,geometry medians and quartiles,1
+scales,1,5,3.96,3.956304,geometry medians and quartiles,1
+scales,1,6,0.70,0.702201142857,geometry medians and quartiles,1
+scales,1,7,10,10,geometry medians and quartiles,1
+scales,1,8,13,13,geometry medians and quartiles,1
+scales,1,9,16,16,geometry medians and quartiles,1
+scales,2,2,10.55,10.552176,geometry medians and quartiles,1
+scales,2,3,1.60,1.60313412334,geometry medians and quartiles,1
+scales,2,4,0.075,0.0752856,geometry medians and quartiles,1
+scales,2,5,4.57,4.565904,geometry medians and quartiles,1
+scales,2,6,1.00,1.00496914286,geometry medians and quartiles,1
+scales,2,7,14,14,geometry medians and quartiles,1
+scales,2,8,18,18,geometry medians and quartiles,1
+scales,2,9,21,21,geometry medians and quartiles,1
+scales,3,2,12.90,12.896125,geometry medians and quartiles,1
+scales,3,3,1.79,1.78705705641,geometry medians and quartiles,1
+scales,3,4,0.034,0.0337154242316,geometry medians and quartiles,1
+scales,3,5,4.25,4.253375,geometry medians and quartiles,1
+scales,3,6,1.23,1.22820238095,geometry medians and quartiles,1
+scales,3,7,12.75,12.75,geometry medians and quartiles,1
+scales,3,8,22,22,geometry medians and quartiles,1
+scales,3,9,33,33,geometry medians and quartiles,1
+scales,4,2,27.68,27.675,geometry medians and quartiles,1
+scales,4,3,1.23,1.22967627997,geometry medians and quartiles,1
+scales,4,4,0.235,0.234621509392,geometry medians and quartiles,1
+scales,4,5,4.75,4.75,geometry medians and quartiles,1
+scales,4,6,2.64,2.63571428571,geometry medians and quartiles,1
+scales,4,7,41,41,geometry medians and quartiles,1
+scales,4,8,46.5,46.5,geometry medians and quartiles,1
+scales,4,9,49.25,49.25,geometry medians and quartiles,1
+scales,5,2,7.03,7.02922,geometry medians and quartiles,1
+scales,5,3,1.72,1.7154427904,geometry medians and quartiles,1
+scales,5,4,0.028,0.028212057275,geometry medians and quartiles,1
+scales,5,5,3.39,3.39447,geometry medians and quartiles,1
+scales,5,6,0.67,0.66944952381,geometry medians and quartiles,1
+scales,5,7,9,9,geometry medians and quartiles,1
+scales,5,8,12,12,geometry medians and quartiles,1
+scales,5,9,19,19,geometry medians and quartiles,1
+scales,6,2,7.84,7.84251,geometry medians and quartiles,1
+scales,6,3,1.89,1.89033876302,geometry medians and quartiles,1
+scales,6,4,0.025,0.0249286527889,geometry medians and quartiles,1
+scales,6,5,3.76,3.760735,geometry medians and quartiles,1
+scales,6,6,0.75,0.746905714286,geometry medians and quartiles,1
+scales,6,7,10,10,geometry medians and quartiles,1
+scales,6,8,14,14,geometry medians and quartiles,1
+scales,6,9,18,18,geometry medians and quartiles,1
+scales,7,2,9.07,9.068,geometry medians and quartiles,1
+scales,7,3,1.55,1.54607766345,geometry medians and quartiles,1
+scales,7,4,0.024,0.0237692756392,geometry medians and quartiles,1
+scales,7,5,5.69,5.687,geometry medians and quartiles,1
+scales,7,6,0.86,0.863619047619,geometry medians and quartiles,1
+scales,7,7,13,13,geometry medians and quartiles,1
+scales,7,8,16,16,geometry medians and quartiles,1
+scales,7,9,18,18,geometry medians and quartiles,1
+shapes,1,3,4,4,minimax C,1
+shapes,1,4,43.0,42.98235282688000,minimax C,1
+shapes,1,5,44.0,44.03354197253000,minimax C,1
+shapes,1,6,164.3,164.3347973407000,minimax C,1
+shapes,1,7,198.6,198.646312674000,minimax C,1
+shapes,1,8,1981,1981,minimax C,1
+shapes,1,9,1984,1984,minimax C,1
+shapes,1,10,2,2,minimax C,1
+shapes,1,11,5,5,minimax C,1
+shapes,2,3,8,8,minimax C,1
+shapes,2,4,21.9,21.87164734271000,minimax C,1
+shapes,2,5,22.3,22.27184745223000,minimax C,1
+shapes,2,6,82.2,82.16739867033000,minimax C,1
+shapes,2,7,123.5,123.4697746011000,minimax C,1
+shapes,2,8,2004,2004,minimax C,1
+shapes,2,9,2002,2002,minimax C,1
+shapes,2,10,7,7,minimax C,1
+shapes,2,11,5,5,minimax C,1
+shapes,3,3,4,4,minimax S,1
+shapes,3,4,42.8,42.7906342369000,minimax S,1
+shapes,3,5,44.3,44.33383955585000,minimax S,1
+shapes,3,6,164.3,164.3347973407000,minimax S,1
+shapes,3,7,198.6,198.646312674000,minimax S,1
+shapes,3,8,1979,1979,minimax S,1
+shapes,3,9,1978,1978,minimax S,1
+shapes,3,10,6,6,minimax S,1
+shapes,3,11,5,5,minimax S,1
+shapes,4,3,8,8,minimax S,1
+shapes,4,4,22.1,22.08264065736000,minimax S,1
+shapes,4,5,22.4,22.36005537417000,minimax S,1
+shapes,4,6,82.2,82.16739867033000,minimax S,1
+shapes,4,7,123.5,123.4697746011000,minimax S,1
+shapes,4,8,2001,2001,minimax S,1
+shapes,4,9,2001,2001,minimax S,1
+shapes,4,10,8,8,minimax S,1
+shapes,4,11,8,8,minimax S,1
+shapes,5,3,4,4,minimax C,1
+shapes,5,4,73.7,73.69941508762000,minimax C,1
+shapes,5,5,72.9,72.876110399000,minimax C,1
+shapes,5,6,216.7,216.7263749569000,minimax C,1
+shapes,5,7,262.0,261.9767446766000,minimax C,1
+shapes,5,8,2786,2786,minimax C,1
+shapes,5,9,2788,2788,minimax C,1
+shapes,5,10,11,11,minimax C,1
+shapes,5,11,13,13,minimax C,1
+shapes,6,3,8,8,minimax C,1
+shapes,6,4,36.7,36.6512493476000,minimax C,1
+shapes,6,5,37.4,37.44990467352000,minimax C,1
+shapes,6,6,108.4,108.3631874785000,minimax C,1
+shapes,6,7,162.8,162.8331741000,minimax C,1
+shapes,6,8,2814,2814,minimax C,1
+shapes,6,9,2815,2815,minimax C,1
+shapes,6,10,6,6,minimax C,1
+shapes,6,11,7,7,minimax C,1
+shapes,7,3,4,4,minimax S,1
+shapes,7,4,74.2,74.20745719915000,minimax S,1
+shapes,7,5,74.0,73.95099489891000,minimax S,1
+shapes,7,6,216.7,216.7263749569000,minimax S,1
+shapes,7,7,262.0,261.9767446766000,minimax S,1
+shapes,7,8,2775,2775,minimax S,1
+shapes,7,9,2774,2774,minimax S,1
+shapes,7,10,14,14,minimax S,1
+shapes,7,11,13,13,minimax S,1
+shapes,8,3,8,8,minimax S,1
+shapes,8,4,37.0,37.04544644479000,minimax S,1
+shapes,8,5,37.6,37.58605137196000,minimax S,1
+shapes,8,6,108.4,108.3631874785000,minimax S,1
+shapes,8,7,162.8,162.8331741000,minimax S,1
+shapes,8,8,2809,2809,minimax S,1
+shapes,8,9,2810,2810,minimax S,1
+shapes,8,10,7,7,minimax S,1
+shapes,8,11,8,8,minimax S,1
+shapes,9,3,4,4,minimax C,1
+shapes,9,4,99.7,99.74635583588000,minimax C,1
+shapes,9,5,99.1,99.0755807425000,minimax C,1
+shapes,9,6,301.9,301.883129223000,minimax C,1
+shapes,9,7,364.9,364.9134051281000,minimax C,1
+shapes,9,8,270,270,minimax C,1
+shapes,9,9,269,269,minimax C,1
+shapes,9,10,3,3,minimax C,1
+shapes,9,11,2,2,minimax C,1
+shapes,10,3,8,8,minimax C,1
+shapes,10,4,52.2,52.20585439328000,minimax C,1
+shapes,10,5,48.8,48.84750582934000,minimax C,1
+shapes,10,6,150.9,150.9415646115000,minimax C,1
+shapes,10,7,226.8,226.8140559651000,minimax C,1
+shapes,10,8,276,276,minimax C,1
+shapes,10,9,276,276,minimax C,1
+shapes,10,10,1,1,minimax C,1
+shapes,10,11,1,1,minimax C,1
+shapes,11,3,4,4,minimax S,1
+shapes,11,4,97.2,97.15155556127000,minimax S,1
+shapes,11,5,93.5,93.50526050563000,minimax S,1
+shapes,11,6,301.9,301.883129223000,minimax S,1
+shapes,11,7,364.9,364.9134051281000,minimax S,1
+shapes,11,8,267,267,minimax S,1
+shapes,11,9,270,270,minimax S,1
+shapes,11,10,1,1,minimax S,1
+shapes,11,11,4,4,minimax S,1
+shapes,12,3,8,8,minimax S,1
+shapes,12,4,51.0,50.95625959337000,minimax S,1
+shapes,12,5,47.7,47.70498813354000,minimax S,1
+shapes,12,6,150.9,150.9415646115000,minimax S,1
+shapes,12,7,226.8,226.8140559651000,minimax S,1
+shapes,12,8,273,273,minimax S,1
+shapes,12,9,273,273,minimax S,1
+shapes,12,10,1,1,minimax S,1
+shapes,12,11,1,1,minimax S,1
+shapes,13,3,4,4,minimax C,1
+shapes,13,4,232.8,232.8128265416000,minimax C,1
+shapes,13,5,234.8,234.8089884388000,minimax C,1
+shapes,13,6,566.4,566.40625000,minimax C,1
+shapes,13,7,684.7,684.6663935986000,minimax C,1
+shapes,13,8,37,37,minimax C,1
+shapes,13,9,37,37,minimax C,1
+shapes,13,10,1,1,minimax C,1
+shapes,13,11,1,1,minimax C,1
+shapes,14,3,8,8,minimax C,1
+shapes,14,4,114.8,114.8081896879000,minimax C,1
+shapes,14,5,113.7,113.7075199583000,minimax C,1
+shapes,14,6,283.2,283.203125000,minimax C,1
+shapes,14,7,425.6,425.5583914781000,minimax C,1
+shapes,14,8,43,43,minimax C,1
+shapes,14,9,43,43,minimax C,1
+shapes,14,10,0,0,minimax C,1
+shapes,14,11,0,0,minimax C,1
+shapes,15,3,4,4,minimax S,1
+shapes,15,4,226.1,226.1471933825000,minimax S,1
+shapes,15,5,213.2,213.228875659000,minimax S,1
+shapes,15,6,566.4,566.40625000,minimax S,1
+shapes,15,7,684.7,684.6663935986000,minimax S,1
+shapes,15,8,35,35,minimax S,1
+shapes,15,9,36,36,minimax S,1
+shapes,15,10,1,1,minimax S,1
+shapes,15,11,2,2,minimax S,1
+shapes,16,3,8,8,minimax S,1
+shapes,16,4,113.1,113.1399835487000,minimax S,1
+shapes,16,5,108.6,108.5782456868000,minimax S,1
+shapes,16,6,283.2,283.203125000,minimax S,1
+shapes,16,7,425.6,425.5583914781000,minimax S,1
+shapes,16,8,42,42,minimax S,1
+shapes,16,9,43,43,minimax S,1
+shapes,16,10,0,0,minimax S,1
+shapes,16,11,1,1,minimax S,1
+shapes,17,3,4,4,minimax C,1
+shapes,17,4,47.4,47.43581571294000,minimax C,1
+shapes,17,5,48.9,48.85423101411000,minimax C,1
+shapes,17,6,175.0,175.0023087933000,minimax C,1
+shapes,17,7,211.5,211.541097283000,minimax C,1
+shapes,17,8,1519,1519,minimax C,1
+shapes,17,9,1525,1525,minimax C,1
+shapes,17,10,4,4,minimax C,1
+shapes,17,11,10,10,minimax C,1
+shapes,18,3,8,8,minimax C,1
+shapes,18,4,23.9,23.90332737325000,minimax C,1
+shapes,18,5,24.0,24.01761392757000,minimax C,1
+shapes,18,6,87.5,87.50115439665000,minimax C,1
+shapes,18,7,131.5,131.4846032067000,minimax C,1
+shapes,18,8,1534,1534,minimax C,1
+shapes,18,9,1538,1538,minimax C,1
+shapes,18,10,2,2,minimax C,1
+shapes,18,11,6,6,minimax C,1
+shapes,19,3,4,4,minimax S,1
+shapes,19,4,47.7,47.69011613907000,minimax S,1
+shapes,19,5,49.1,49.07483655314000,minimax S,1
+shapes,19,6,175.0,175.0023087933000,minimax S,1
+shapes,19,7,211.5,211.541097283000,minimax S,1
+shapes,19,8,1518,1518,minimax S,1
+shapes,19,9,1523,1523,minimax S,1
+shapes,19,10,5,5,minimax S,1
+shapes,19,11,10,10,minimax S,1
+shapes,20,3,8,8,minimax S,1
+shapes,20,4,24.0,23.95931211291000,minimax S,1
+shapes,20,5,24.2,24.20641388781000,minimax S,1
+shapes,20,6,87.5,87.50115439665000,minimax S,1
+shapes,20,7,131.5,131.4846032067000,minimax S,1
+shapes,20,8,1537,1537,minimax S,1
+shapes,20,9,1536,1536,minimax S,1
+shapes,20,10,5,5,minimax S,1
+shapes,20,11,4,4,minimax S,1
+shapes,21,3,4,4,minimax C,1
+shapes,21,4,41.0,41.01185740265000,minimax C,1
+shapes,21,5,40.0,39.99285623808000,minimax C,1
+shapes,21,6,175.2,175.2107207961000,minimax C,1
+shapes,21,7,211.8,211.7930236951000,minimax C,1
+shapes,21,8,611,611,minimax C,1
+shapes,21,9,609,609,minimax C,1
+shapes,21,10,2,2,minimax C,1
+shapes,21,11,0,0,minimax C,1
+shapes,22,3,8,8,minimax C,1
+shapes,22,4,19.7,19.741513824000,minimax C,1
+shapes,22,5,19.9,19.94984471384000,minimax C,1
+shapes,22,6,87.6,87.60536039807000,minimax C,1
+shapes,22,7,131.6,131.6411895379000,minimax C,1
+shapes,22,8,613,613,minimax C,1
+shapes,22,9,612,612,minimax C,1
+shapes,22,10,1,1,minimax C,1
+shapes,22,11,0,0,minimax C,1
+shapes,23,3,4,4,minimax S,1
+shapes,23,4,41.0,40.998668044000,minimax S,1
+shapes,23,5,40.0,40.04048485893000,minimax S,1
+shapes,23,6,175.2,175.2107207961000,minimax S,1
+shapes,23,7,211.8,211.7930236951000,minimax S,1
+shapes,23,8,611,611,minimax S,1
+shapes,23,9,610,610,minimax S,1
+shapes,23,10,1,1,minimax S,1
+shapes,23,11,0,0,minimax S,1
+shapes,24,3,8,8,minimax S,1
+shapes,24,4,20.1,20.08231033135000,minimax S,1
+shapes,24,5,19.8,19.84073708581000,minimax S,1
+shapes,24,6,87.6,87.60536039807000,minimax S,1
+shapes,24,7,131.6,131.6411895379000,minimax S,1
+shapes,24,8,613,613,minimax S,1
+shapes,24,9,612,612,minimax S,1
+shapes,24,10,1,1,minimax S,1
+shapes,24,11,0,0,minimax S,1
+shapes,25,3,4,4,minimax C,1
+shapes,25,4,48.9,48.85543100335000,minimax C,1
+shapes,25,5,49.6,49.6475743346000,minimax C,1
+shapes,25,6,197.1,197.1248851631000,minimax C,1
+shapes,25,7,238.3,238.2826535073000,minimax C,1
+shapes,25,8,1571,1571,minimax C,1
+shapes,25,9,1565,1565,minimax C,1
+shapes,25,10,21,21,minimax C,1
+shapes,25,11,15,15,minimax C,1
+shapes,26,3,8,8,minimax C,1
+shapes,26,4,24.3,24.34235345207000,minimax C,1
+shapes,26,5,25.4,25.35454832441000,minimax C,1
+shapes,26,6,98.6,98.56244258153000,minimax C,1
+shapes,26,7,148.1,148.1059734957000,minimax C,1
+shapes,26,8,1622,1622,minimax C,1
+shapes,26,9,1624,1624,minimax C,1
+shapes,26,10,14,14,minimax C,1
+shapes,26,11,16,16,minimax C,1
+shapes,27,3,4,4,minimax S,1
+shapes,27,4,49.5,49.51548449453000,minimax S,1
+shapes,27,5,50.7,50.74787830413000,minimax S,1
+shapes,27,6,197.1,197.1248851631000,minimax S,1
+shapes,27,7,238.3,238.2826535073000,minimax S,1
+shapes,27,8,1565,1565,minimax S,1
+shapes,27,9,1561,1561,minimax S,1
+shapes,27,10,18,18,minimax S,1
+shapes,27,11,14,14,minimax S,1
+shapes,28,3,8,8,minimax S,1
+shapes,28,4,24.6,24.60698647744000,minimax S,1
+shapes,28,5,25.6,25.64300258599000,minimax S,1
+shapes,28,6,98.6,98.56244258153000,minimax S,1
+shapes,28,7,148.1,148.1059734957000,minimax S,1
+shapes,28,8,1617,1617,minimax S,1
+shapes,28,9,1622,1622,minimax S,1
+shapes,28,10,14,14,minimax S,1
+shapes,28,11,19,19,minimax S,1
+step,1,1,8,8,cap_independent,1
+step,1,2,9,9,cap_independent,1
+step,1,3,3.471,3.4712428558000000,cap_independent,1
+step,1,4,131.503,131.503470333000000,cap_independent,1
+step,1,5,2190.523,2190.522939705000000,cap_independent,1
+step,2,1,16,16,cap_independent,1
+step,2,2,9,9,cap_independent,1
+step,2,3,1.110,1.1096627643000000,cap_independent,1
+step,2,4,43.918,43.918243560000000,cap_independent,1
+step,2,5,299.193,299.193022524000000,cap_independent,1
+step,3,1,32,32,cap_independent,1
+step,3,2,9,9,cap_independent,1
+step,3,3,0.353,0.3528684119000000,cap_independent,1
+step,3,4,9.720,9.7201584730000000,cap_independent,1
+step,3,5,105.537,105.536882336000000,cap_independent,1
+step,4,1,64,64,cap_independent,1
+step,4,2,9,9,cap_independent,1
+step,4,3,0.095,0.0951881742000000,cap_independent,1
+step,4,4,3.024,3.0242227293000000,cap_independent,1
+step,4,5,23.062,23.062039565000000,cap_independent,1
+vel,1,2,2181,2181,"speed, individual",1
+vel,1,3,610,610,"speed, individual",1
+vel,1,4,828,828,"speed, individual",1
+vel,1,5,1216,1216,"speed, individual",1
+vel,1,6,45,45,"speed, individual",1
+vel,1,7,920,920,"speed, individual",1
+vel,1,8,772,772,"speed, individual",1
+vel,1,9,909,909,"speed, individual",1
+vel,1,10,906,906,"speed, individual",1
+vel,1,11,148,148,"speed, individual",1
+vel,1,12,135,135,"speed, individual",1
+vel,2,2,2903,2903,"speed, individual",1
+vel,2,3,507,507,"speed, individual",1
+vel,2,4,672,672,"speed, individual",1
+vel,2,5,1080,1080,"speed, individual",1
+vel,2,6,110,110,"speed, individual",1
+vel,2,7,1713,1713,"speed, individual",1
+vel,2,8,1256,1256,"speed, individual",1
+vel,2,9,1692,1692,"speed, individual",1
+vel,2,10,1703,1703,"speed, individual",1
+vel,2,11,457,457,"speed, individual",1
+vel,2,12,435,435,"speed, individual",1
+vel,3,2,296,296,"speed, individual",1
+vel,3,3,29,29,"speed, individual",1
+vel,3,4,39,39,"speed, individual",1
+vel,3,5,65,65,"speed, individual",1
+vel,3,6,10,10,"speed, individual",1
+vel,3,7,221,221,"speed, individual",1
+vel,3,8,143,143,"speed, individual",1
+vel,3,9,216,216,"speed, individual",1
+vel,3,10,217,217,"speed, individual",1
+vel,3,11,78,78,"speed, individual",1
+vel,3,12,72,72,"speed, individual",1
+vel,4,2,44,44,"speed, individual",1
+vel,4,3,3,3,"speed, individual",1
+vel,4,4,3,3,"speed, individual",1
+vel,4,5,4,4,"speed, individual",1
+vel,4,6,0,0,"speed, individual",1
+vel,4,7,40,40,"speed, individual",1
+vel,4,8,4,4,"speed, individual",1
+vel,4,9,37,37,"speed, individual",1
+vel,4,10,40,40,"speed, individual",1
+vel,4,11,36,36,"speed, individual",1
+vel,4,12,33,33,"speed, individual",1
+vel,5,2,1703,1703,"speed, individual",1
+vel,5,3,222,222,"speed, individual",1
+vel,5,4,364,364,"speed, individual",1
+vel,5,5,655,655,"speed, individual",1
+vel,5,6,99,99,"speed, individual",1
+vel,5,7,949,949,"speed, individual",1
+vel,5,8,683,683,"speed, individual",1
+vel,5,9,935,935,"speed, individual",1
+vel,5,10,937,937,"speed, individual",1
+vel,5,11,266,266,"speed, individual",1
+vel,5,12,248,248,"speed, individual",1
+vel,6,2,672,672,"speed, individual",1
+vel,6,3,67,67,"speed, individual",1
+vel,6,4,108,108,"speed, individual",1
+vel,6,5,213,213,"speed, individual",1
+vel,6,6,19,19,"speed, individual",1
+vel,6,7,440,440,"speed, individual",1
+vel,6,8,383,383,"speed, individual",1
+vel,6,9,435,435,"speed, individual",1
+vel,6,10,435,435,"speed, individual",1
+vel,6,11,57,57,"speed, individual",1
+vel,6,12,52,52,"speed, individual",1
+vel,7,2,2177,2177,"speed, individual",1
+vel,7,3,374,374,"speed, individual",1
+vel,7,4,580,580,"speed, individual",1
+vel,7,5,895,895,"speed, individual",1
+vel,7,6,125,125,"speed, individual",1
+vel,7,7,1157,1157,"speed, individual",1
+vel,7,8,877,877,"speed, individual",1
+vel,7,9,1140,1140,"speed, individual",1
+vel,7,10,1142,1142,"speed, individual",1
+vel,7,11,280,280,"speed, individual",1
+vel,7,12,259,259,"speed, individual",1
+windows,1,2,1630,1630,delay paired areas,1
+windows,1,3,0.193,0.193220855976,delay paired areas,1
+windows,1,4,0.184,0.183976565008,delay paired areas,1
+windows,1,5,91.3,91.30050052356259105158659573083600404679,delay paired areas,1
+windows,1,6,94.2,94.247200378700,delay paired areas,1
+windows,1,7,16.81,16.809247354000,delay paired areas,1
+windows,1,8,0.23,0.230605327467000,delay paired areas,1
+windows,1,9,0.136,0.136317968111,delay paired areas,1
+windows,1,10,93.4,93.39113897614424221499537840921684657577,delay paired areas,1
+windows,1,11,95.6,95.587986156400,delay paired areas,1
+windows,2,2,2641,2641,delay paired areas,1
+windows,2,3,0.319,0.31911892755,delay paired areas,1
+windows,2,4,0.326,0.326176548632,delay paired areas,1
+windows,2,5,92.3,92.32366394369953754252017258635964603097,delay paired areas,1
+windows,2,6,95.2,95.213078503200,delay paired areas,1
+windows,2,7,24.50,24.4966412982000,delay paired areas,1
+windows,2,8,0.47,0.471269824096000,delay paired areas,1
+windows,2,9,0.241,0.24050808342,delay paired areas,1
+windows,2,10,94.4,94.38526604803626604027594475102985709036,delay paired areas,1
+windows,2,11,96.8,96.776796447100,delay paired areas,1
+windows,3,2,242,242,delay paired areas,1
+windows,3,3,0.407,0.406723589549,delay paired areas,1
+windows,3,4,0.376,0.376252485688,delay paired areas,1
+windows,3,5,91.6,91.62816589129807498250945271483211282235,delay paired areas,1
+windows,3,6,96.7,96.66153059100,delay paired areas,1
+windows,3,7,34.05,34.0502241981000,delay paired areas,1
+windows,3,8,1.95,1.94808987861000,delay paired areas,1
+windows,3,9,0.262,0.261911049027,delay paired areas,1
+windows,3,10,94.3,94.25873143234600328498038244772762402212,delay paired areas,1
+windows,3,11,97.9,97.921999010500,delay paired areas,1
+windows,4,2,44,44,delay paired areas,1
+windows,4,3,0.795,0.795125000402,delay paired areas,1
+windows,4,4,0.799,0.799022170902,delay paired areas,1
+windows,4,5,91.3,91.33337855567864401272401837055173037578,delay paired areas,1
+windows,4,6,97.6,97.561002832100,delay paired areas,1
+windows,4,7,68.91,68.9104737946000,delay paired areas,1
+windows,4,8,4.22,4.22450421387000,delay paired areas,1
+windows,4,9,0.653,0.652592408439,delay paired areas,1
+windows,4,10,93.0,93.01554966123077193187281320917211007636,delay paired areas,1
+windows,4,11,98.3,98.332739745700,delay paired areas,1
+windows,5,2,1304,1304,delay paired areas,1
+windows,5,3,0.215,0.215125565773,delay paired areas,1
+windows,5,4,0.179,0.178697595315,delay paired areas,1
+windows,5,5,91.4,91.40114844996182693665212583157146726004,delay paired areas,1
+windows,5,6,94.8,94.767315280700,delay paired areas,1
+windows,5,7,18.50,18.4983280469000,delay paired areas,1
+windows,5,8,0.39,0.389537067082000,delay paired areas,1
+windows,5,9,0.157,0.157312972214,delay paired areas,1
+windows,5,10,92.8,92.81426805754929501735210282777347817735,delay paired areas,1
+windows,5,11,95.8,95.803241232900,delay paired areas,1
+windows,6,2,444,444,delay paired areas,1
+windows,6,3,0.182,0.182170135923,delay paired areas,1
+windows,6,4,0.131,0.131394614454,delay paired areas,1
+windows,6,5,91.8,91.84728978284476503480815816968061207939,delay paired areas,1
+windows,6,6,94.7,94.736840725500,delay paired areas,1
+windows,6,7,14.85,14.8518032844000,delay paired areas,1
+windows,6,8,0.29,0.288805062715000,delay paired areas,1
+windows,6,9,0.119,0.119449784723,delay paired areas,1
+windows,6,10,93.5,93.54601541988749725509206014611496086388,delay paired areas,1
+windows,6,11,96.6,96.613283378800,delay paired areas,1
+windows,7,2,1661,1661,delay paired areas,1
+windows,7,3,0.224,0.223617358582,delay paired areas,1
+windows,7,4,0.222,0.222291978905,delay paired areas,1
+windows,7,5,91.4,91.42209505306980989871712301934375954277,delay paired areas,1
+windows,7,6,94.9,94.939685246600,delay paired areas,1
+windows,7,7,19.18,19.1816844637000,delay paired areas,1
+windows,7,8,0.96,0.955551298786000,delay paired areas,1
+windows,7,9,0.191,0.190961589192,delay paired areas,1
+windows,7,10,92.3,92.30766413436645882854294800049948256298,delay paired areas,1
+windows,7,11,95.6,95.616697632200,delay paired areas,1

@@ -1,0 +1,25 @@
+# Locally retrieved and reconstructed records
+/data/
+/datasets/
+/results/
+/tables/
+/figs/
+/checks/
+/logs/
+/tmp/
+/build/
+/.numba_cache/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.pem
+*.key
+*.zip
+*.npz
+*.npy
+*.parquet
+*.tar*
+.DS_Store
+Thumbs.db

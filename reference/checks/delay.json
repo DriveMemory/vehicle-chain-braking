@@ -1,0 +1,11 @@
+{
+  "pair": {
+    "cases": 20000,
+    "root_max_abs_m": 1.4566126083082054e-13
+  },
+  "structured": {
+    "cases": 10000,
+    "pair_first": 5569,
+    "tie": 1227
+  }
+}

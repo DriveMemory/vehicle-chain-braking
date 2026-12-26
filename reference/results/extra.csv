@@ -1,0 +1,8 @@
+source,N,C_intrinsic,C_cumulative,S_intrinsic,S_cumulative,D_intrinsic,D_cumulative,kernel,D_multi,endpoint_pass_C_fail,endpoint_pass_D_fail,endpoint_pass_S_fail,endpoint_pass_T_fail
+I80,2181,120,43,120,42,120,343,1651,639,17,11,16,19
+US101,2903,30,36,30,42,30,770,1831,1102,12,6,18,12
+I294L1,296,12,3,12,5,12,85,154,111,3,3,5,5
+I294L2,44,1,0,1,0,1,35,4,37,1,0,1,1
+I90S,1703,104,46,104,49,104,363,1166,596,15,7,18,18
+I90M,672,50,8,50,8,50,79,467,196,23,15,23,22
+I395,2177,386,124,386,130,386,717,835,1338,154,70,160,148

@@ -1,0 +1,17 @@
+{
+  "sharp_family_cases": 2688,
+  "arbitrary_family_cases": 9408,
+  "largest_error_s": {
+    "continuum": 3.552713678800501e-15,
+    "grid": 8.881784197001252e-16,
+    "bound": 4.440892098500626e-16
+  },
+  "positive_transient_correction": 6926,
+  "cell_positions": [
+    548,
+    760,
+    260
+  ],
+  "motion_checks": 48384,
+  "per_side_tolerance_s": 1e-07
+}

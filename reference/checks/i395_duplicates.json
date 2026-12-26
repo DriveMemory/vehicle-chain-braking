@@ -1,0 +1,13 @@
+{
+  "conflicting_keys": 26649,
+  "field_differences": {
+    "xloc_kf": 0,
+    "yloc_kf": 0,
+    "lane_kf": 0,
+    "speed_kf": 26649,
+    "acceleration_kf": 26649,
+    "length_smoothed": 1901,
+    "width_smoothed": 1901,
+    "type_most_common": 1901
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "sets": {
+    "rows": 5,
+    "systems": 307
+  },
+  "followup": {
+    "rows": 2
+  },
+  "structural": {
+    "rows": 8,
+    "conditional_assertion_rows": [
+      3,
+      8
+    ]
+  },
+  "input": {
+    "rows": 6,
+    "identifiers": {
+      "8ect-6jqj": "10.21949/1504477",
+      "7zjf-a4zf": "10.21949/1404217",
+      "tpsq-zrwa": "10.21949/1404224",
+      "9uas-hf8b": "10.21949/1404218",
+      "6a6e-vfvi": "10.21949/1404212",
+      "97n2-kuqi": "10.21949/1404222"
+    }
+  },
+  "counts": [
+    3,
+    25
+  ]
+}

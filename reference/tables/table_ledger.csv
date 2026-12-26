@@ -1,0 +1,25 @@
+table,sources,records,columns
+base,"main.csv | N, C, D, S, T, loss, loss/N, loss/C, rescue, CnotT, TnotC",7,12
+orders,"ordercheck.csv | fatal, no_permutation, order_failure, order_dependent. extra.csv | kernel, endpoint_pass_C_fail, endpoint_pass_S_fail",7,8
+matches,"main.csv | T, equiX, equiXnotT, TnotequiX, equiB, matchT, matchTnotT, TnotmatchT, T1, T4",7,11
+fixed,"main.csv | D, C/B/Ss at 2, 4, 8, 16, 32, C or S",21,9
+quality,"robust.csv | point_plus_lane, same_ids_chord, chord, lane_unique",24,9
+scales,"geometry.csv | median v, h, abs_speed_check, speed_range, B, quartiles K_clock",7,9
+inputs,"sources.csv and coverage.csv | raw, duplicates, unresolved rows, runs, retained runs, centers, stable, n8",7,9
+vel,"speed.csv point | N, coast, weak_pre, intrinsic, extra_C_fail, C, D, T, X, loss, rescue",7,12
+windows,"delay.csv point all and band | pair_first, L_mean, L_med, coverage, frac_X, CnotT, TnotC, band(L_mean, coverage, frac_X)",7,11
+certificate,"certificates.csv | point, C, K, continuous, success, forced_fail, guaranteed, undecided, false_pass, false_fail",28,9
+sampling,"extraction.csv | point loss/N for standard, early, late, back_first, front, rear, unflagged",7,8
+recording,"runs.csv NGSIM | sorted by run, N C D S T loss rescue equiX matchT",6,10
+length,sensitivity.csv base | loss/N by links,7,5
+motion,"sensitivity.csv | observed_speeds, equal_slew25, observed_slew25, secant_observed, near_equal_observed",35,10
+ratios,"robust.csv | point_plus_lane N, lead 3,5,7 and gaps -/+0.5 recoveries/losses",7,7
+shapes,minimax.csv | family K mean_delay_loss mean_bound passed only_x only_shape for x and limit (seconds to ms),28,11
+cap,"cap.csv | gamma=1.25, uniform optimum unconstrained gain_pct share_pct + cap_matrices.csv | delta_pct m=32,64,128",8,9
+step,"cap_independent.csv | bins, count, min, median and max of 1e6*gap",4,5
+coarse,"small_grid.csv | means x, gain_pct bounded and mixture by family",8,10
+coarseroad,cap_roads.csv | gain_ms = 1000 * (critical lag with constrained levels minus with uniform),8,9
+compare,cap_roads.csv | only_bounded and only_x among all snapshot chains at r=1,8,9
+restricted,restricted.csv | sites n N D shuffled C S T equiX matchT T_extends X_extends,14,12
+pair,paired_check.csv | finite_difference diff se_difference paired_err_se,8,7
+mesh,"continuous.csv | m=128, q, nodes, estimate, residual, lower, upper",6,6

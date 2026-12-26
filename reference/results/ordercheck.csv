@@ -1,0 +1,8 @@
+site,N,fatal,no_permutation,order_failure,order_dependent,rescued_order,matchT_counterparts,terminal_accepts_more,always_C,always_S,D_check_errors,first_check_errors
+I80,2181,120,58,285,501,249,6,19,1936,1931,0,0
+US101,2903,30,313,457,766,427,5,12,2776,2754,0,0
+I294L1,296,12,52,33,53,31,2,5,275,268,0,0
+I294L2,44,1,30,5,6,5,0,1,43,41,0,0
+I90S,1703,104,113,250,417,214,3,18,1488,1475,0,0
+I90M,672,50,14,65,149,60,0,22,600,592,0,0
+I395,2177,386,245,472,769,376,11,148,1452,1416,0,0

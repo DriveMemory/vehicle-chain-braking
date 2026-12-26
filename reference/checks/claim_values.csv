@@ -1,0 +1,256 @@
+section,source,statistic,estimate,relation,shown
+Finite systems,finite.csv,number of systems,307.0,=,307
+Finite systems,finite.csv,smallest K,16.0,=,16
+Finite systems,finite.csv,largest K,18432.0,=,18432
+Finite systems,finite.csv,max absolute residual,2.350283523355756e-09,<,2.36e-09
+Finite systems,finite.csv,largest imbalance (s),0.11020630047305482,<=,0.125
+Finite systems,finite.csv,"x, m=128, alpha=0",0.3813027382821236,=,0.38130
+Finite systems,finite.csv,"x, m=128, alpha=-1",1.016280316344228,=,1.01628
+Finite systems,finite.csv,"x, m=128, alpha=1",0.3812858955155965,=,0.38129
+Finite systems,finite.csv,"x, chi=4, limiting mean",0.37728945486109183,=,0.37729
+Finite systems,finite.csv,"near, m=128, chi=4",1.0164551908964647,=,1.01646
+Finite systems,finite.csv,"limiting mean chi=8, s",0.17644679682620762,=,0.17645
+Finite systems,finite.csv,"limiting mean chi=8, b",0.19826181741959323,=,0.19826
+Finite systems,finite.csv,"limiting mean chi=8, x",0.218760483207122,=,0.21876
+Finite systems,finite.csv,"limiting mean chi=8, reg",0.23059657899571245,=,0.23060
+Finite systems,finite.csv,"max relative discrepancy %, U m=32",5.676310016678565,=,5.68
+Finite systems,finite.csv,"max relative discrepancy %, U m=128",1.393969890815816,=,1.39
+Finite systems,finite.csv,"max relative discrepancy %, T m=48",4.05091875224044,=,4.05
+Finite systems,finite.csv,"max relative discrepancy %, T m=128",1.5040746949285255,=,1.50
+Finite systems,montecarlo.csv,finite=True settings,24.0,=,24
+Finite systems,montecarlo.csv,finite=True paths,1402000.0,=,1402000
+Finite systems,montecarlo.csv,finite=False settings,4.0,=,4
+Finite systems,montecarlo.csv,finite=False paths,275000.0,=,275000
+Finite systems,montecarlo.csv,max discrepancy SE,3.094140226313446,=,3.09
+Finite systems,distribution.csv,"max survival error, matrix vs diffusion",0.03723698935329267,<,0.0373
+Finite systems,distribution.csv,"max survival error, MC vs matrix",0.0035131482082920718,<,0.0036
+Finite systems,coarse.csv,K=4096 m=1024,8169.556416441389,=,8169.56
+Finite systems,coarse.csv,K=16 m=32,34.0,=,34
+Dependence,dependent.csv beta=-0.5 independent=0,sample,1.5868463454861113,=,1.587
+Dependence,dependent.csv beta=-0.5 independent=0,SE,0.005684101736125032,=,0.006
+Dependence,dependent.csv beta=-0.5 independent=0,limit,1.6026951787996342,=,1.603
+Dependence,dependent.csv beta=0.5 independent=0,sample,0.48658092447916673,=,0.487
+Dependence,dependent.csv beta=0.5 independent=0,SE,0.0024127293807646457,=,0.002
+Dependence,dependent.csv beta=0.5 independent=0,limit,0.46551231465475806,=,0.466
+Dependence,dependent.csv beta=0.5 independent=1,sample,0.7462895138888889,=,0.746
+Dependence,dependent.csv beta=0.5 independent=1,SE,0.0035882912044594277,=,0.004
+Dependence,dependent.csv beta=0.5 independent=1,limit,0.7357588823428847,=,0.736
+Atoms,atoms.csv,tie=1 scaled,0.5719987653231364,=,0.5720
+Atoms,atoms.csv,tie=1 limit,0.5676676416183064,=,0.56767
+Atoms,atoms.csv,tie=0 scaled,0.7427122000426492,=,0.7427
+Atoms,atoms.csv,tie=0 limit,0.7357588823428847,=,0.73576
+Design,envelope.csv chi=8,optimum,0.2314630170675629,=,0.23146
+Design,envelope.csv chi=8,floor05,0.23138722279638727,=,0.23139
+Design,envelope.csv,gain at chi=8 (%),5.80659435114439,=,5.81
+Design,envelope.csv,mixture gain at chi=8 (%),5.771947201867511,=,5.77
+Design,extra_grids.csv,mixture gain % m=128 chi=8,5.182547500842749,=,5.18
+Design,extra_grids.csv,mixture gain % m=32 chi=64,-0.05676594069123908,=,-0.057
+S2,followup.csv reg,reference,0.23665299447972502,=,0.236653
+S2,followup.csv reg,old_mean,0.23464215087890625,=,0.234642
+S2,followup.csv reg,old_se,0.0006498876759747291,=,0.000650
+S2,followup.csv reg,mean,0.23660142578125,=,0.236601
+S2,followup.csv reg,se,0.0002664329263358116,=,0.000266
+S2,followup.csv reg,old_standardized,-3.094140226313446,=,-3.09
+S2,followup.csv reg,standardized,-0.19355227292742638,=,-0.19
+S2,followup.csv continuous,reference,1.0161786706688996,=,1.016179
+S2,followup.csv continuous,old_mean,0.9955402026367187,=,0.995540
+S2,followup.csv continuous,old_se,0.00505681219582284,=,0.005057
+S2,followup.csv continuous,mean,1.0170698046875,=,1.017070
+S2,followup.csv continuous,se,0.0018575549641730324,=,0.001858
+S2,followup.csv continuous,old_standardized,-4.081319857840313,=,-4.08
+S2,followup.csv continuous,standardized,0.47973493963186165,=,0.48
+S2,replay.json,sum_links,407773267.0,=,407773267
+S2,replay.json,n,25000.0,=,25000
+S2,verification.json,draws,10000.0,=,10000
+S2,verification.json,modes,2.0,=,2
+S2,verification.json,threshold_tests,60000.0,=,60000
+S2,verification.json,peak error seconds,2.1316282072803006e-14,<,2.2e-14
+S2,verification.json,inverse error seconds,9.769962616701378e-13,<,9.8e-13
+S2,verification.json chain,condition_chains,544000.0,=,544000
+S2,verification.json chain,discrepant,0.0,=,0
+S2,verification.json direct enumeration,condition_chains,768.0,=,768
+S2,verification.json direct enumeration,action_vectors,196608.0,=,196608
+S2,verification.json direct enumeration,discrepant,0.0,=,0
+S2,verification.json ramp,pairs,120.0,=,120
+S2,verification.json ramp,gap error m,8.897634131699306e-07,<,8.9e-07
+S2,delay.json,cases,20000.0,=,20000
+S2,delay.json,root error m,1.4566126083082054e-13,<,1.5e-13
+S2,delay.json,cases,10000.0,=,10000
+S2,delay.json,tie,1227.0,=,1227
+S3,minimax.json,sharp_family_cases,2688.0,=,2688
+S3,minimax.json,arbitrary_family_cases,9408.0,=,9408
+S3,minimax.json,motion_checks,48384.0,=,48384
+S3,minimax.json,positive_transient_correction,6926.0,=,6926
+S3,minimax.json,attainment max error (s),3.552713678800501e-15,<,4e-15
+Bounded loss,cap.csv,parameter combinations,72.0,=,72
+Bounded loss,cap_matrices.csv,matrix controls,15.0,=,15
+Bounded loss,cap_independent.csv,independent optimizations,36.0,=,36
+Bounded loss,cap.csv,max integration discrepancy,3.31956684362922e-14,<,1e-11
+Bounded loss,cap_independent.csv,largest 64-cell gap,2.3062039564703e-05,<,2.4e-05
+Bounded loss,cap.csv,chi 8 gamma 1.25 mean,0.225217445462519,=,0.22522
+Bounded loss,cap.csv,chi 8 gain percent,2.951612723073,=,2.95
+Bounded loss,cap.csv,chi 8 gain share percent,50.8320806410608,=,50.83
+Bounded loss,cap_matrices.csv,chi 8 finite gain percent at 32,2.2221840915914726,=,2.22
+Bounded loss,cap_matrices.csv,chi 8 finite max factor at 32,1.25000000000001,=,1.25000000
+Bounded loss,cap_matrices.csv,chi 8 finite gain percent at 64,2.629961111226775,=,2.63
+Bounded loss,cap_matrices.csv,chi 8 finite max factor at 64,1.25000000000006,=,1.25000000
+Bounded loss,cap_matrices.csv,chi 8 finite gain percent at 128,2.790830658697896,=,2.79
+Bounded loss,cap_matrices.csv,chi 8 finite max factor at 128,1.25000000000023,=,1.25000000
+Small grids,small_grid.csv,matrix count,72.0,=,72
+Small grids,small_grid.csv,independent cutoffs,530448.0,=,530448
+Small grids,small_grid.csv,maximum cutoff error,9.9920072216264e-16,<,1e-12
+Small grids,small_grid.csv,maximum residual,1.4210854715202e-13,<,1.5e-13
+Small grids,small_grid.csv,simulations,24.0,=,24
+Small grids,small_grid.csv,"largest discrepancy, K=4 switched x",3.0270963307062,=,3.03
+Small grids,small_grid.csv,C gain % K=4,-0.8952359905587737,=,-0.90
+Small grids,small_grid.csv,S gain % K=4,-0.3229303666087424,=,-0.32
+Small grids,small_grid.csv,C gain % K=8,1.3005827607699638,=,1.30
+Small grids,small_grid.csv,S gain % K=8,1.9661829167597622,=,1.97
+Small grids,small_grid.csv,C gain % K=128,2.2221840915951585,=,2.22
+Small grids,small_grid.csv,S gain % K=128,2.2221840915951585,=,2.22
+Small grids,small_grid.csv,C mean at K=2,5.5,=,5.50000
+Small grids,small_grid.csv,S mean at K=2,5.3443180272606,=,5.34432
+Small grids,small_grid.csv,End mean at K=2,6.0,=,6.00000
+Small grids,paired_check.csv,follow-up S K=4 x,2.6700642450141,=,2.67
+Small grids,paired_check.csv,max paired absolute discrepancy,2.031609427745,=,2.03
+Small grids,cap_roads.csv I-80,only_bounded,4.0,=,4
+Small grids,cap_roads.csv I-80,only_x,2.0,=,2
+Small grids,cap_roads.csv I-80,threshold_higher,435.0,=,435
+Small grids,cap_roads.csv I-80,threshold_lower,441.0,=,441
+Small grids,cap_roads.csv US-101,only_bounded,12.0,=,12
+Small grids,cap_roads.csv US-101,only_x,10.0,=,10
+Small grids,cap_roads.csv US-101,threshold_higher,874.0,=,874
+Small grids,cap_roads.csv US-101,threshold_lower,675.0,=,675
+Small grids,cap_roads.csv,"I80 gain ms, K=4",-0.16262383194136,=,-0.16
+Small grids,cap_roads.csv,"I80 gain ms, K=8",0.42140836812679,=,0.42
+Small grids,cap_roads.csv,"US101 gain ms, K=4",1.7439722824652,=,1.74
+Small grids,cap_roads.csv,"US101 gain ms, K=8",0.37236247504338,=,0.37
+Prefixes,restricted.csv I80 n8,N,2181.0,=,2181.000
+Prefixes,restricted.csv I80 n8,D,7.1334250343879,=,7.133
+Prefixes,restricted.csv I80 n8,T,7.67308574048602,=,7.673
+Prefixes,restricted.csv I80 n8,equiX,7.67079321412196,=,7.671
+Prefixes,restricted.csv US101 n8,N,2903.0,=,2903.000
+Prefixes,restricted.csv US101 n8,D,6.92903892524974,=,6.929
+Prefixes,restricted.csv US101 n8,T,7.86703410265243,=,7.867
+Prefixes,restricted.csv US101 n8,equiX,7.88356872201171,=,7.884
+Prefixes,restricted.csv US101 n16,N,1058.0,=,1058.000
+Prefixes,restricted.csv US101 n16,D,11.3270321361059,=,11.327
+Prefixes,restricted.csv US101 n16,shuffled,11.1578248245663,=,11.158
+Prefixes,restricted.csv US101 n16,T,15.3431001890359,=,15.343
+Prefixes,restricted.csv US101 n16,equiX,15.3998109640832,=,15.400
+Prefixes,prefix_survival.csv US101 n16,D,424.0,=,424
+Prefixes,prefix_survival.csv US101 n16,T,961.0,=,961
+Prefixes,prefix_survival.csv US101 n16,shuffled %,45.8313937165544,=,45.83
+Prefixes,prefix_survival.csv US101 n16,observed %,40.07561436672968,=,40.08
+Prefixes,restricted.csv I90S n16,N,324.0,=,324.000
+Prefixes,restricted.csv I90S n16,D,10.0308641975309,=,10.031
+Prefixes,restricted.csv I90S n16,shuffled,12.009761126505,=,12.010
+Prefixes,restricted.csv I90S n16,T,13.0617283950617,=,13.062
+Prefixes,restricted.csv I90S n16,equiX,13.1141975308642,=,13.114
+Prefixes,prefix_survival.csv I90S n16,D,163.0,=,163
+Prefixes,prefix_survival.csv I90S n16,T,244.0,=,244
+Prefixes,prefix_survival.csv I90S n16,shuffled %,55.6463212713213,=,55.65
+Prefixes,prefix_survival.csv I90S n16,observed %,50.308641975308646,=,50.31
+S1,i395_duplicates.json,conflicting_keys,26649.0,=,26649
+S1,i395_duplicates.json,xloc_kf,0.0,=,0
+S1,i395_duplicates.json,yloc_kf,0.0,=,0
+S1,i395_duplicates.json,lane_kf,0.0,=,0
+S1,i395_duplicates.json,speed_kf,26649.0,=,26649
+S1,i395_duplicates.json,acceleration_kf,26649.0,=,26649
+S1,i395_duplicates.json,length_smoothed,1901.0,=,1901
+S1,i395_duplicates.json,width_smoothed,1901.0,=,1901
+S1,i395_duplicates.json,type_most_common,1901.0,=,1901
+S1,sources.csv,conflicted_ids,78.0,=,78
+S1,sources.csv,exact_duplicates,704000.0,=,704000
+Roads and abstract,main.csv I80,N,2181.0,=,2181
+Roads and abstract,main.csv I80,C,2018.0,=,2018
+Roads and abstract,main.csv I80,D,1718.0,=,1718
+Roads and abstract,main.csv I80,S,2019.0,=,2019
+Roads and abstract,main.csv I80,T,2010.0,=,2010
+Roads and abstract,main.csv I80,loss,300.0,=,300
+Roads and abstract,main.csv I80,rescue,291.0,=,291
+Roads and abstract,main.csv I80,CnotT,9.0,=,9
+Roads and abstract,main.csv I80,TnotC,1.0,=,1
+Roads and abstract,main.csv I80,CnotS,1.0,=,1
+Roads and abstract,main.csv I80,SnotC,2.0,=,2
+Roads and abstract,main.csv I80,equiX,2009.0,=,2009
+Roads,main.csv I80,equiXnotT,5.0,=,5
+Roads,main.csv I80,TnotequiX,6.0,=,6
+Roads,main.csv I80,matched endpoints disagreements,6.0,=,6
+Roads,geometry.csv I80,median clock K,13.0,=,13
+Order,ordercheck.csv I80,fatal,120.0,=,120
+Order,ordercheck.csv I80,no_permutation,58.0,=,58
+Order,ordercheck.csv I80,order_failure,285.0,=,285
+Order,ordercheck.csv I80,order_dependent,501.0,=,501
+Order,order.csv I80,feasible all orders %,80.02892949940001,=,80.03
+Order,main.csv I80,feasible original %,78.7712058688675,=,78.77
+Roads,certificates.csv I80,forced_fail,209.0,=,209
+Roads,certificates.csv I80,half_success,1730.0,=,1730
+Roads,certificates.csv I80,total heuristic errors,150.0,=,150
+Speeds,speed.csv I80,coast,610.0,=,610
+Speeds,speed.csv I80,intrinsic,1216.0,=,1216
+Speeds,speed.csv I80,C,920.0,=,920
+Speeds,speed.csv I80,loss,148.0,=,148
+Speeds,speed.csv I80,rescue,135.0,=,135
+Roads,sensitivity.csv I80 equal_slew25,rescue,251.0,=,251
+Roads,sensitivity.csv I80 equal_slew25,loss,273.0,=,273
+Roads,sensitivity.csv I80 unique,rescue,66.0,=,66
+Roads,sensitivity.csv I80 unique,loss,68.0,=,68
+Delays,delay.csv I80,pairs first,1630.0,=,1630
+Delays,delay.csv I80,loss mean,0.193220855976,=,0.193
+Delays,delay.csv I80,coverage %,91.30050052349999,=,91.3
+Delays,delay.csv I80,frac_X %,94.2472003787,=,94.2
+Delays,delay.csv I80,recovery band %,93.39113897620001,=,93.4
+Roads and abstract,main.csv US101,N,2903.0,=,2903
+Roads and abstract,main.csv US101,C,2837.0,=,2837
+Roads and abstract,main.csv US101,D,2103.0,=,2103
+Roads and abstract,main.csv US101,S,2831.0,=,2831
+Roads and abstract,main.csv US101,T,2818.0,=,2818
+Roads and abstract,main.csv US101,loss,734.0,=,734
+Roads and abstract,main.csv US101,rescue,715.0,=,715
+Roads and abstract,main.csv US101,CnotT,19.0,=,19
+Roads and abstract,main.csv US101,TnotC,0.0,=,0
+Roads and abstract,main.csv US101,CnotS,7.0,=,7
+Roads and abstract,main.csv US101,SnotC,1.0,=,1
+Roads and abstract,main.csv US101,equiX,2830.0,=,2830
+Roads,main.csv US101,equiXnotT,12.0,=,12
+Roads,main.csv US101,TnotequiX,0.0,=,0
+Roads,main.csv US101,C2,2640.0,=,2640
+Roads,main.csv US101,B2,2548.0,=,2548
+Roads,main.csv US101,C8,2814.0,=,2814
+Roads,main.csv US101,B8,2814.0,=,2814
+Roads,main.csv US101,matched endpoints disagreements,5.0,=,5
+Roads,geometry.csv US101,median clock K,18.0,=,18
+Order,ordercheck.csv US101,fatal,30.0,=,30
+Order,ordercheck.csv US101,no_permutation,313.0,=,313
+Order,ordercheck.csv US101,order_failure,457.0,=,457
+Order,ordercheck.csv US101,order_dependent,766.0,=,766
+Order,order.csv US101,feasible all orders %,73.4151862605,=,73.42
+Order,main.csv US101,feasible original %,72.44230106786084,=,72.44
+Roads,certificates.csv US101,forced_fail,469.0,=,469
+Roads,certificates.csv US101,half_success,2085.0,=,2085
+Roads,certificates.csv US101,total heuristic errors,336.0,=,336
+Speeds,speed.csv US101,coast,507.0,=,507
+Speeds,speed.csv US101,intrinsic,1080.0,=,1080
+Speeds,speed.csv US101,C,1713.0,=,1713
+Speeds,speed.csv US101,loss,457.0,=,457
+Speeds,speed.csv US101,rescue,435.0,=,435
+Roads,sensitivity.csv US101 equal_slew25,rescue,673.0,=,673
+Roads,sensitivity.csv US101 equal_slew25,loss,694.0,=,694
+Roads,sensitivity.csv US101 unique,rescue,119.0,=,119
+Roads,sensitivity.csv US101 unique,loss,122.0,=,122
+Delays,delay.csv US101,pairs first,2641.0,=,2641
+Delays,delay.csv US101,loss mean,0.31911892755,=,0.319
+Delays,delay.csv US101,coverage %,92.3236639437,=,92.3
+Delays,delay.csv US101,frac_X %,95.2130785032,=,95.2
+Delays,delay.csv US101,recovery band %,94.3852660478,=,94.4
+Roads,extra.csv I395,kernel,835.0,=,835
+Roads,extra.csv I395,endpoint_pass_C_fail,154.0,=,154
+Roads,extra.csv I395,N,2177.0,=,2177
+Roads,extra.csv I80,endpoint_pass_C_fail,17.0,=,17
+Design,minimax.csv I80,mean_x_loss ms,42.98235282688,=,43.0
+Design,minimax.csv I80,mean_delay_loss ms,44.03354197253,=,44.0
+Design,minimax.csv US101,mean_x_loss ms,73.69941508762,=,73.7
+Design,minimax.csv US101,mean_delay_loss ms,72.876110399,=,72.9
+Design,minimax.csv I80,x_passed,1981.0,=,1981
+Design,minimax.csv I80,passed,1984.0,=,1984

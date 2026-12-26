@@ -1,0 +1,770 @@
+{
+  "prefix_comparisons": 109736,
+  "totals_compared": 56,
+  "mismatches": 0,
+  "series": {
+    "I80": {
+      "rows": 2181,
+      "prefix": {
+        "C": {
+          "compared": 2181,
+          "mismatch": 0,
+          "success": 2018
+        },
+        "D": {
+          "compared": 2181,
+          "mismatch": 0,
+          "success": 1718
+        },
+        "S": {
+          "compared": 2181,
+          "mismatch": 0,
+          "success": 2019
+        },
+        "T": {
+          "compared": 2181,
+          "mismatch": 0,
+          "success": 2010
+        },
+        "equiX": {
+          "compared": 2181,
+          "mismatch": 0,
+          "success": 2009
+        },
+        "matchT": {
+          "compared": 2181,
+          "mismatch": 0,
+          "success": 2012
+        },
+        "equiB": {
+          "compared": 2181,
+          "mismatch": 0,
+          "success": 2006
+        },
+        "obs_C": {
+          "compared": 2181,
+          "mismatch": 0,
+          "success": 920
+        },
+        "obs_D": {
+          "compared": 2181,
+          "mismatch": 0,
+          "success": 772
+        },
+        "obs_S": {
+          "compared": 2181,
+          "mismatch": 0,
+          "success": 921
+        },
+        "obs_T": {
+          "compared": 2181,
+          "mismatch": 0,
+          "success": 909
+        }
+      },
+      "success": {
+        "X": {
+          "reference": 906,
+          "independent": 906
+        },
+        "XnotT": {
+          "reference": 2,
+          "independent": 2
+        },
+        "TnotX": {
+          "reference": 5,
+          "independent": 5
+        },
+        "C": {
+          "reference": 920,
+          "independent": 920
+        },
+        "D": {
+          "reference": 772,
+          "independent": 772
+        },
+        "T": {
+          "reference": 909,
+          "independent": 909
+        },
+        "loss": {
+          "reference": 148,
+          "independent": 148
+        },
+        "rescue": {
+          "reference": 135,
+          "independent": 135
+        }
+      },
+      "differences": 0,
+      "on_lost_stops": {
+        "reciprocal_X": {
+          "both": 286,
+          "only_clock": 5,
+          "only_sustained": 5,
+          "neither": 4
+        },
+        "same_endpoint_M": {
+          "both": 290,
+          "only_clock": 1,
+          "only_sustained": 4,
+          "neither": 5
+        }
+      }
+    },
+    "US101": {
+      "rows": 2903,
+      "prefix": {
+        "C": {
+          "compared": 2903,
+          "mismatch": 0,
+          "success": 2837
+        },
+        "D": {
+          "compared": 2903,
+          "mismatch": 0,
+          "success": 2103
+        },
+        "S": {
+          "compared": 2903,
+          "mismatch": 0,
+          "success": 2831
+        },
+        "T": {
+          "compared": 2903,
+          "mismatch": 0,
+          "success": 2818
+        },
+        "equiX": {
+          "compared": 2903,
+          "mismatch": 0,
+          "success": 2830
+        },
+        "matchT": {
+          "compared": 2903,
+          "mismatch": 0,
+          "success": 2821
+        },
+        "equiB": {
+          "compared": 2903,
+          "mismatch": 0,
+          "success": 2825
+        },
+        "obs_C": {
+          "compared": 2903,
+          "mismatch": 0,
+          "success": 1713
+        },
+        "obs_D": {
+          "compared": 2903,
+          "mismatch": 0,
+          "success": 1256
+        },
+        "obs_S": {
+          "compared": 2903,
+          "mismatch": 0,
+          "success": 1709
+        },
+        "obs_T": {
+          "compared": 2903,
+          "mismatch": 0,
+          "success": 1692
+        }
+      },
+      "success": {
+        "X": {
+          "reference": 1703,
+          "independent": 1703
+        },
+        "XnotT": {
+          "reference": 14,
+          "independent": 14
+        },
+        "TnotX": {
+          "reference": 3,
+          "independent": 3
+        },
+        "C": {
+          "reference": 1713,
+          "independent": 1713
+        },
+        "D": {
+          "reference": 1256,
+          "independent": 1256
+        },
+        "T": {
+          "reference": 1692,
+          "independent": 1692
+        },
+        "loss": {
+          "reference": 457,
+          "independent": 457
+        },
+        "rescue": {
+          "reference": 435,
+          "independent": 435
+        }
+      },
+      "differences": 0,
+      "on_lost_stops": {
+        "reciprocal_X": {
+          "both": 715,
+          "only_clock": 0,
+          "only_sustained": 12,
+          "neither": 7
+        },
+        "same_endpoint_M": {
+          "both": 714,
+          "only_clock": 1,
+          "only_sustained": 4,
+          "neither": 15
+        }
+      }
+    },
+    "I294L1": {
+      "rows": 296,
+      "prefix": {
+        "C": {
+          "compared": 296,
+          "mismatch": 0,
+          "success": 281
+        },
+        "D": {
+          "compared": 296,
+          "mismatch": 0,
+          "success": 199
+        },
+        "S": {
+          "compared": 296,
+          "mismatch": 0,
+          "success": 279
+        },
+        "T": {
+          "compared": 296,
+          "mismatch": 0,
+          "success": 278
+        },
+        "equiX": {
+          "compared": 296,
+          "mismatch": 0,
+          "success": 280
+        },
+        "matchT": {
+          "compared": 296,
+          "mismatch": 0,
+          "success": 280
+        },
+        "equiB": {
+          "compared": 296,
+          "mismatch": 0,
+          "success": 280
+        },
+        "obs_C": {
+          "compared": 296,
+          "mismatch": 0,
+          "success": 221
+        },
+        "obs_D": {
+          "compared": 296,
+          "mismatch": 0,
+          "success": 143
+        },
+        "obs_S": {
+          "compared": 296,
+          "mismatch": 0,
+          "success": 219
+        },
+        "obs_T": {
+          "compared": 296,
+          "mismatch": 0,
+          "success": 216
+        }
+      },
+      "success": {
+        "X": {
+          "reference": 217,
+          "independent": 217
+        },
+        "XnotT": {
+          "reference": 2,
+          "independent": 2
+        },
+        "TnotX": {
+          "reference": 1,
+          "independent": 1
+        },
+        "C": {
+          "reference": 221,
+          "independent": 221
+        },
+        "D": {
+          "reference": 143,
+          "independent": 143
+        },
+        "T": {
+          "reference": 216,
+          "independent": 216
+        },
+        "loss": {
+          "reference": 78,
+          "independent": 78
+        },
+        "rescue": {
+          "reference": 72,
+          "independent": 72
+        }
+      },
+      "differences": 0,
+      "on_lost_stops": {
+        "reciprocal_X": {
+          "both": 79,
+          "only_clock": 0,
+          "only_sustained": 2,
+          "neither": 1
+        },
+        "same_endpoint_M": {
+          "both": 79,
+          "only_clock": 0,
+          "only_sustained": 2,
+          "neither": 1
+        }
+      }
+    },
+    "I294L2": {
+      "rows": 44,
+      "prefix": {
+        "C": {
+          "compared": 44,
+          "mismatch": 0,
+          "success": 43
+        },
+        "D": {
+          "compared": 44,
+          "mismatch": 0,
+          "success": 8
+        },
+        "S": {
+          "compared": 44,
+          "mismatch": 0,
+          "success": 43
+        },
+        "T": {
+          "compared": 44,
+          "mismatch": 0,
+          "success": 43
+        },
+        "equiX": {
+          "compared": 44,
+          "mismatch": 0,
+          "success": 43
+        },
+        "matchT": {
+          "compared": 44,
+          "mismatch": 0,
+          "success": 43
+        },
+        "equiB": {
+          "compared": 44,
+          "mismatch": 0,
+          "success": 43
+        },
+        "obs_C": {
+          "compared": 44,
+          "mismatch": 0,
+          "success": 40
+        },
+        "obs_D": {
+          "compared": 44,
+          "mismatch": 0,
+          "success": 4
+        },
+        "obs_S": {
+          "compared": 44,
+          "mismatch": 0,
+          "success": 37
+        },
+        "obs_T": {
+          "compared": 44,
+          "mismatch": 0,
+          "success": 37
+        }
+      },
+      "success": {
+        "X": {
+          "reference": 40,
+          "independent": 40
+        },
+        "XnotT": {
+          "reference": 3,
+          "independent": 3
+        },
+        "TnotX": {
+          "reference": 0,
+          "independent": 0
+        },
+        "C": {
+          "reference": 40,
+          "independent": 40
+        },
+        "D": {
+          "reference": 4,
+          "independent": 4
+        },
+        "T": {
+          "reference": 37,
+          "independent": 37
+        },
+        "loss": {
+          "reference": 36,
+          "independent": 36
+        },
+        "rescue": {
+          "reference": 33,
+          "independent": 33
+        }
+      },
+      "differences": 0,
+      "on_lost_stops": {
+        "reciprocal_X": {
+          "both": 35,
+          "only_clock": 0,
+          "only_sustained": 0,
+          "neither": 0
+        },
+        "same_endpoint_M": {
+          "both": 35,
+          "only_clock": 0,
+          "only_sustained": 0,
+          "neither": 0
+        }
+      }
+    },
+    "I90S": {
+      "rows": 1703,
+      "prefix": {
+        "C": {
+          "compared": 1703,
+          "mismatch": 0,
+          "success": 1553
+        },
+        "D": {
+          "compared": 1703,
+          "mismatch": 0,
+          "success": 1236
+        },
+        "S": {
+          "compared": 1703,
+          "mismatch": 0,
+          "success": 1550
+        },
+        "T": {
+          "compared": 1703,
+          "mismatch": 0,
+          "success": 1540
+        },
+        "equiX": {
+          "compared": 1703,
+          "mismatch": 0,
+          "success": 1542
+        },
+        "matchT": {
+          "compared": 1703,
+          "mismatch": 0,
+          "success": 1541
+        },
+        "equiB": {
+          "compared": 1703,
+          "mismatch": 0,
+          "success": 1541
+        },
+        "obs_C": {
+          "compared": 1703,
+          "mismatch": 0,
+          "success": 949
+        },
+        "obs_D": {
+          "compared": 1703,
+          "mismatch": 0,
+          "success": 683
+        },
+        "obs_S": {
+          "compared": 1703,
+          "mismatch": 0,
+          "success": 953
+        },
+        "obs_T": {
+          "compared": 1703,
+          "mismatch": 0,
+          "success": 935
+        }
+      },
+      "success": {
+        "X": {
+          "reference": 937,
+          "independent": 937
+        },
+        "XnotT": {
+          "reference": 9,
+          "independent": 9
+        },
+        "TnotX": {
+          "reference": 7,
+          "independent": 7
+        },
+        "C": {
+          "reference": 949,
+          "independent": 949
+        },
+        "D": {
+          "reference": 683,
+          "independent": 683
+        },
+        "T": {
+          "reference": 935,
+          "independent": 935
+        },
+        "loss": {
+          "reference": 266,
+          "independent": 266
+        },
+        "rescue": {
+          "reference": 248,
+          "independent": 248
+        }
+      },
+      "differences": 0,
+      "on_lost_stops": {
+        "reciprocal_X": {
+          "both": 302,
+          "only_clock": 2,
+          "only_sustained": 4,
+          "neither": 9
+        },
+        "same_endpoint_M": {
+          "both": 303,
+          "only_clock": 1,
+          "only_sustained": 2,
+          "neither": 11
+        }
+      }
+    },
+    "I90M": {
+      "rows": 672,
+      "prefix": {
+        "C": {
+          "compared": 672,
+          "mismatch": 0,
+          "success": 614
+        },
+        "D": {
+          "compared": 672,
+          "mismatch": 0,
+          "success": 543
+        },
+        "S": {
+          "compared": 672,
+          "mismatch": 0,
+          "success": 614
+        },
+        "T": {
+          "compared": 672,
+          "mismatch": 0,
+          "success": 614
+        },
+        "equiX": {
+          "compared": 672,
+          "mismatch": 0,
+          "success": 613
+        },
+        "matchT": {
+          "compared": 672,
+          "mismatch": 0,
+          "success": 614
+        },
+        "equiB": {
+          "compared": 672,
+          "mismatch": 0,
+          "success": 613
+        },
+        "obs_C": {
+          "compared": 672,
+          "mismatch": 0,
+          "success": 440
+        },
+        "obs_D": {
+          "compared": 672,
+          "mismatch": 0,
+          "success": 383
+        },
+        "obs_S": {
+          "compared": 672,
+          "mismatch": 0,
+          "success": 439
+        },
+        "obs_T": {
+          "compared": 672,
+          "mismatch": 0,
+          "success": 435
+        }
+      },
+      "success": {
+        "X": {
+          "reference": 435,
+          "independent": 435
+        },
+        "XnotT": {
+          "reference": 1,
+          "independent": 1
+        },
+        "TnotX": {
+          "reference": 1,
+          "independent": 1
+        },
+        "C": {
+          "reference": 440,
+          "independent": 440
+        },
+        "D": {
+          "reference": 383,
+          "independent": 383
+        },
+        "T": {
+          "reference": 435,
+          "independent": 435
+        },
+        "loss": {
+          "reference": 57,
+          "independent": 57
+        },
+        "rescue": {
+          "reference": 52,
+          "independent": 52
+        }
+      },
+      "differences": 0,
+      "on_lost_stops": {
+        "reciprocal_X": {
+          "both": 70,
+          "only_clock": 1,
+          "only_sustained": 0,
+          "neither": 0
+        },
+        "same_endpoint_M": {
+          "both": 71,
+          "only_clock": 0,
+          "only_sustained": 0,
+          "neither": 0
+        }
+      }
+    },
+    "I395": {
+      "rows": 2177,
+      "prefix": {
+        "C": {
+          "compared": 2177,
+          "mismatch": 0,
+          "success": 1667
+        },
+        "D": {
+          "compared": 2177,
+          "mismatch": 0,
+          "success": 1074
+        },
+        "S": {
+          "compared": 2177,
+          "mismatch": 0,
+          "success": 1661
+        },
+        "T": {
+          "compared": 2177,
+          "mismatch": 0,
+          "success": 1628
+        },
+        "equiX": {
+          "compared": 2177,
+          "mismatch": 0,
+          "success": 1644
+        },
+        "matchT": {
+          "compared": 2177,
+          "mismatch": 0,
+          "success": 1633
+        },
+        "equiB": {
+          "compared": 2177,
+          "mismatch": 0,
+          "success": 1641
+        },
+        "obs_C": {
+          "compared": 2177,
+          "mismatch": 0,
+          "success": 1157
+        },
+        "obs_D": {
+          "compared": 2177,
+          "mismatch": 0,
+          "success": 877
+        },
+        "obs_S": {
+          "compared": 2177,
+          "mismatch": 0,
+          "success": 1153
+        },
+        "obs_T": {
+          "compared": 2177,
+          "mismatch": 0,
+          "success": 1140
+        }
+      },
+      "success": {
+        "X": {
+          "reference": 1142,
+          "independent": 1142
+        },
+        "XnotT": {
+          "reference": 11,
+          "independent": 11
+        },
+        "TnotX": {
+          "reference": 9,
+          "independent": 9
+        },
+        "C": {
+          "reference": 1157,
+          "independent": 1157
+        },
+        "D": {
+          "reference": 877,
+          "independent": 877
+        },
+        "T": {
+          "reference": 1140,
+          "independent": 1140
+        },
+        "loss": {
+          "reference": 280,
+          "independent": 280
+        },
+        "rescue": {
+          "reference": 259,
+          "independent": 259
+        }
+      },
+      "differences": 0,
+      "on_lost_stops": {
+        "reciprocal_X": {
+          "both": 549,
+          "only_clock": 2,
+          "only_sustained": 21,
+          "neither": 21
+        },
+        "same_endpoint_M": {
+          "both": 551,
+          "only_clock": 0,
+          "only_sustained": 8,
+          "neither": 34
+        }
+      }
+    }
+  }
+}

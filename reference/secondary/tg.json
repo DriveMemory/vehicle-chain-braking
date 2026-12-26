@@ -1,0 +1,232 @@
+{
+  "I294L1": {
+    "raw": 1024281,
+    "ambiguous_ids": 0,
+    "lengths": {
+      "4": {
+        "reference": 716,
+        "independent": 716,
+        "matched": 716,
+        "missed": 0,
+        "extra": 0,
+        "max_error_g": 7.275957614183426e-12,
+        "max_error_ms": 0.0,
+        "sha_membership": "22223d63754b3008921f0218962dec89bea786ddac1608aa946210a4e0385783"
+      },
+      "8": {
+        "reference": 296,
+        "independent": 296,
+        "matched": 296,
+        "missed": 0,
+        "extra": 0,
+        "max_error_g": 7.275957614183426e-12,
+        "max_error_ms": 0.0,
+        "sha_membership": "c5c6f85fabf4fecddfedfe15f1e75815ede81bbf5f7c8529e10daaa16a0cdd32"
+      },
+      "12": {
+        "reference": 147,
+        "independent": 147,
+        "matched": 147,
+        "missed": 0,
+        "extra": 0,
+        "max_error_g": 7.275957614183426e-12,
+        "max_error_ms": 0.0,
+        "sha_membership": "fd38c3d2f8993d0273b11caba361a23e5a3f2fd28a42e8f967eff7649bb45114"
+      },
+      "16": {
+        "reference": 76,
+        "independent": 76,
+        "matched": 76,
+        "missed": 0,
+        "extra": 0,
+        "max_error_g": 7.275957614183426e-12,
+        "max_error_ms": 0.0,
+        "sha_membership": "b077cdaf9c6e95a7e038e202e9c1502044320167f6c27878a28086b4072528c5"
+      }
+    }
+  },
+  "I294L2": {
+    "raw": 137928,
+    "ambiguous_ids": 0,
+    "lengths": {
+      "4": {
+        "reference": 161,
+        "independent": 161,
+        "matched": 161,
+        "missed": 0,
+        "extra": 0,
+        "max_error_g": 2.0463630789890885e-12,
+        "max_error_ms": 0.0,
+        "sha_membership": "7d3f39a1f00c2e647b9809f3352d3976dcd4882691089b9bda060d13ab823659"
+      },
+      "8": {
+        "reference": 44,
+        "independent": 44,
+        "matched": 44,
+        "missed": 0,
+        "extra": 0,
+        "max_error_g": 2.0463630789890885e-12,
+        "max_error_ms": 0.0,
+        "sha_membership": "7cce872ea7d206fdbcd89053aeae33813c1545b2aa0f36ed2c74cd346a9f872e"
+      },
+      "12": {
+        "reference": 7,
+        "independent": 7,
+        "matched": 7,
+        "missed": 0,
+        "extra": 0,
+        "max_error_g": 1.8189894035458565e-12,
+        "max_error_ms": 0.0,
+        "sha_membership": "4b762ef6060307f4ca7d29fd37f9de6fdb0475d7d678ad65b07dc907f99a0e24"
+      },
+      "16": {
+        "reference": 1,
+        "independent": 1,
+        "matched": 1,
+        "missed": 0,
+        "extra": 0,
+        "max_error_g": 6.821210263296962e-13,
+        "max_error_ms": 0.0,
+        "sha_membership": "160f6220187121949302684115b689664bcb20e48723fed8054d91eacb0d3077"
+      }
+    }
+  },
+  "I90S": {
+    "raw": 4023022,
+    "ambiguous_ids": 0,
+    "lengths": {
+      "4": {
+        "reference": 4267,
+        "independent": 4267,
+        "matched": 4267,
+        "missed": 0,
+        "extra": 0,
+        "max_error_g": 8.526512829121202e-13,
+        "max_error_ms": 0.0,
+        "sha_membership": "4df7f3b7bf6b82512d9aeaa42cac844c3fb488d695fd045ec3f64eb49c70a489"
+      },
+      "8": {
+        "reference": 1703,
+        "independent": 1703,
+        "matched": 1703,
+        "missed": 0,
+        "extra": 0,
+        "max_error_g": 8.526512829121202e-13,
+        "max_error_ms": 0.0,
+        "sha_membership": "936e0c7a1c9b61582ba5d95fff1ae23620db2afad9acac17135f142b85cfdbd3"
+      },
+      "12": {
+        "reference": 708,
+        "independent": 708,
+        "matched": 708,
+        "missed": 0,
+        "extra": 0,
+        "max_error_g": 8.526512829121202e-13,
+        "max_error_ms": 0.0,
+        "sha_membership": "62b9295fe87d53b2ef3bbbd5283368be8618da49d25af43f7a8f6247699e7f5a"
+      },
+      "16": {
+        "reference": 324,
+        "independent": 324,
+        "matched": 324,
+        "missed": 0,
+        "extra": 0,
+        "max_error_g": 8.526512829121202e-13,
+        "max_error_ms": 0.0,
+        "sha_membership": "7ad31cf22f9b1762cd792530533f630fdffe19925e373c3b334174d7d61bce8a"
+      }
+    }
+  },
+  "I90M": {
+    "raw": 1784748,
+    "ambiguous_ids": 0,
+    "lengths": {
+      "4": {
+        "reference": 1580,
+        "independent": 1580,
+        "matched": 1580,
+        "missed": 0,
+        "extra": 0,
+        "max_error_g": 3.637978807091713e-12,
+        "max_error_ms": 0.0,
+        "sha_membership": "4e485f852209bcc554673856fe45a38f71afedf08ab79a86366923d19440dc11"
+      },
+      "8": {
+        "reference": 672,
+        "independent": 672,
+        "matched": 672,
+        "missed": 0,
+        "extra": 0,
+        "max_error_g": 3.637978807091713e-12,
+        "max_error_ms": 0.0,
+        "sha_membership": "f1239bb9e86c2a43e984b60394e756053dbd4d208db49c99f7566f27ecb570ac"
+      },
+      "12": {
+        "reference": 342,
+        "independent": 342,
+        "matched": 342,
+        "missed": 0,
+        "extra": 0,
+        "max_error_g": 3.637978807091713e-12,
+        "max_error_ms": 0.0,
+        "sha_membership": "403ee13d619e6cee69d02efadc943562b9dc42a75fa8a99ebd03d9f17f09494c"
+      },
+      "16": {
+        "reference": 195,
+        "independent": 195,
+        "matched": 195,
+        "missed": 0,
+        "extra": 0,
+        "max_error_g": 3.183231456205249e-12,
+        "max_error_ms": 0.0,
+        "sha_membership": "38133e8be538420c34987ad852aa731f3c9f6e78d9b308756d7b9d9a42c711a9"
+      }
+    }
+  },
+  "I395": {
+    "raw": 4323461,
+    "ambiguous_ids": 78,
+    "lengths": {
+      "4": {
+        "reference": 5235,
+        "independent": 5235,
+        "matched": 5235,
+        "missed": 0,
+        "extra": 0,
+        "max_error_g": 3.979039320256561e-13,
+        "max_error_ms": 0.0,
+        "sha_membership": "9e4f82d18b98508c3437b0a2f2c7e4e4c8cb5413e3aab87fd031d27d3eb3b618"
+      },
+      "8": {
+        "reference": 2177,
+        "independent": 2177,
+        "matched": 2177,
+        "missed": 0,
+        "extra": 0,
+        "max_error_g": 3.979039320256561e-13,
+        "max_error_ms": 0.0,
+        "sha_membership": "25e864930fbe0c63108152fabc9cec20dcac2ab62f4f6614b0d27ce84da2ee0e"
+      },
+      "12": {
+        "reference": 1119,
+        "independent": 1119,
+        "matched": 1119,
+        "missed": 0,
+        "extra": 0,
+        "max_error_g": 3.481659405224491e-13,
+        "max_error_ms": 0.0,
+        "sha_membership": "c01d9e1bff533c190937f5a8c944e9e7cc95dbb4634a780c456b5f142025d49c"
+      },
+      "16": {
+        "reference": 602,
+        "independent": 602,
+        "matched": 602,
+        "missed": 0,
+        "extra": 0,
+        "max_error_g": 3.375077994860476e-13,
+        "max_error_ms": 0.0,
+        "sha_membership": "47ce95e6e18987373f71f662e8fdde58387c608b89cc1964a969e9f1a0f7eb74"
+      }
+    }
+  }
+}
